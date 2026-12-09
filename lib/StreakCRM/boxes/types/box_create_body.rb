@@ -1,0 +1,31 @@
+# frozen_string_literal: true
+
+module StreakCRM
+  module Boxes
+    module Types
+      class BoxCreateBody < Internal::Types::Model
+        field :pipeline_key, -> { String }, optional: false, nullable: false, api_name: "pipelineKey"
+
+        field :override_validator, -> { Internal::Types::Boolean }, optional: true, nullable: false, api_name: "overrideValidator"
+
+        field :notes, -> { String }, optional: true, nullable: true
+
+        field :stage_key, -> { String }, optional: true, nullable: true, api_name: "stageKey"
+
+        field :fields, -> { Internal::Types::Hash[String, StreakCRM::Types::BoxFieldInput] }, optional: true, nullable: true
+
+        field :assigned_to_sharing_entries, -> { Internal::Types::Array[StreakCRM::Types::AssigneeInput] }, optional: true, nullable: true, api_name: "assignedToSharingEntries"
+
+        field :linked_box_keys, -> { Internal::Types::Array[String] }, optional: true, nullable: true, api_name: "linkedBoxKeys"
+
+        field :follower_keys, -> { Internal::Types::Array[String] }, optional: true, nullable: true, api_name: "followerKeys"
+
+        field :contacts, -> { Internal::Types::Array[StreakCRM::Types::BoxContactLinkBody] }, optional: true, nullable: true
+
+        field :organizations, -> { Internal::Types::Array[StreakCRM::Types::BoxOrganizationLinkBody] }, optional: true, nullable: true
+
+        field :name, -> { String }, optional: false, nullable: false
+      end
+    end
+  end
+end
