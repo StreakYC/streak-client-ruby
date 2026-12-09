@@ -2,26 +2,26 @@
 
 require "test_helper"
 
-describe StreakCRM::Internal::Types::Utils do
-  Utils = StreakCRM::Internal::Types::Utils
+describe Streak_crm::Internal::Types::Utils do
+  Utils = Streak_crm::Internal::Types::Utils
 
   module TestUtils
-    class M < StreakCRM::Internal::Types::Model
+    class M < Streak_crm::Internal::Types::Model
       field :value, String
     end
 
-    class UnionMemberA < StreakCRM::Internal::Types::Model
+    class UnionMemberA < Streak_crm::Internal::Types::Model
       literal :type, "A"
       field :only_on_a, String
     end
 
-    class UnionMemberB < StreakCRM::Internal::Types::Model
+    class UnionMemberB < Streak_crm::Internal::Types::Model
       literal :type, "B"
       field :only_on_b, String
     end
 
     module U
-      extend StreakCRM::Internal::Types::Union
+      extend Streak_crm::Internal::Types::Union
 
       discriminant :type
 
@@ -29,8 +29,8 @@ describe StreakCRM::Internal::Types::Utils do
       member -> { UnionMemberB }, key: "B"
     end
 
-    SymbolStringHash = StreakCRM::Internal::Types::Hash[Symbol, String]
-    SymbolModelHash = -> { StreakCRM::Internal::Types::Hash[Symbol, TestUtils::M] }
+    SymbolStringHash = Streak_crm::Internal::Types::Hash[Symbol, String]
+    SymbolModelHash = -> { Streak_crm::Internal::Types::Hash[Symbol, TestUtils::M] }
   end
 
   describe ".coerce" do
@@ -58,7 +58,7 @@ describe StreakCRM::Internal::Types::Utils do
       end
 
       it "raises an error if value cannot be coerced and strict" do
-        assert_raises StreakCRM::Internal::Errors::TypeError do
+        assert_raises Streak_crm::Internal::Errors::TypeError do
           Utils.coerce(String, Object.new, strict: true)
         end
       end
@@ -89,7 +89,7 @@ describe StreakCRM::Internal::Types::Utils do
       end
 
       it "raises an error if value cannot be coerced and strict" do
-        assert_raises StreakCRM::Internal::Errors::TypeError do
+        assert_raises Streak_crm::Internal::Errors::TypeError do
           Utils.coerce(Symbol, Object.new, strict: true)
         end
       end
@@ -119,7 +119,7 @@ describe StreakCRM::Internal::Types::Utils do
       end
 
       it "raises an error if value cannot be coerced and strict" do
-        assert_raises StreakCRM::Internal::Errors::TypeError do
+        assert_raises Streak_crm::Internal::Errors::TypeError do
           Utils.coerce(Integer, Object.new, strict: true)
         end
       end
@@ -147,7 +147,7 @@ describe StreakCRM::Internal::Types::Utils do
       end
 
       it "raises an error if value cannot be coerced and strict" do
-        assert_raises StreakCRM::Internal::Errors::TypeError do
+        assert_raises Streak_crm::Internal::Errors::TypeError do
           Utils.coerce(Float, Object.new, strict: true)
         end
       end
@@ -175,7 +175,7 @@ describe StreakCRM::Internal::Types::Utils do
 
     describe "Enum" do
       module ExampleEnum
-        extend StreakCRM::Internal::Types::Enum
+        extend Streak_crm::Internal::Types::Enum
 
         FOO = :FOO
         BAR = :BAR
@@ -193,9 +193,9 @@ describe StreakCRM::Internal::Types::Utils do
     end
 
     describe "Array" do
-      StringArray = StreakCRM::Internal::Types::Array[String]
-      ModelArray = -> { StreakCRM::Internal::Types::Array[TestUtils::M] }
-      UnionArray = -> { StreakCRM::Internal::Types::Array[TestUtils::U] }
+      StringArray = Streak_crm::Internal::Types::Array[String]
+      ModelArray = -> { Streak_crm::Internal::Types::Array[TestUtils::M] }
+      UnionArray = -> { Streak_crm::Internal::Types::Array[TestUtils::U] }
 
       it "coerces an array of literals" do
         assert_equal %w[a b c], Utils.coerce(StringArray, %w[a b c])

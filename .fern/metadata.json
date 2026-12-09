@@ -3,11 +3,11 @@
   "generatorName": "fernapi/fern-ruby-sdk",
   "generatorVersion": "1.47.1",
   "generatorConfig": {
-    "moduleName": "StreakCRM"
+    "moduleName": "streak_crm"
   },
   "originGitCommit": "af9b9efb56cd7b5fd5ded4d9ea0c7dfd00e79f9d",
   "originGitCommitIsDirty": true,
   "invokedBy": "manual",
-  "requestedVersion": "0.1.0",
-  "sdkVersion": "0.1.0"
+  "requestedVersion": "0.1.1",
+  "sdkVersion": "0.1.1"
 }

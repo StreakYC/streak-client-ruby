@@ -12,7 +12,7 @@ class CursorItemIteratorTest < Minitest::Test
   def make_iterator(initial_cursor:)
     @times_called = 0
 
-    StreakCRM::Internal::CursorItemIterator.new(initial_cursor:, cursor_field: :next_cursor, item_field: :cards) do |cursor|
+    Streak_crm::Internal::CursorItemIterator.new(initial_cursor:, cursor_field: :next_cursor, item_field: :cards) do |cursor|
       @times_called += 1
       cursor ||= 0
       next_cursor = cursor + 10
@@ -118,7 +118,7 @@ class CursorItemIteratorTest < Minitest::Test
   end
 
   def test_load_first_page_raises_api_errors_at_the_call
-    iterator = StreakCRM::Internal::CursorItemIterator.new(initial_cursor: nil, cursor_field: :next_cursor, item_field: :cards) do |_cursor|
+    iterator = Streak_crm::Internal::CursorItemIterator.new(initial_cursor: nil, cursor_field: :next_cursor, item_field: :cards) do |_cursor|
       raise ArgumentError, "first page failed"
     end
 
@@ -251,7 +251,7 @@ class CursorItemIteratorTest < Minitest::Test
     responses = NUMBERS.each_slice(10).map.with_index do |cards, index|
       PageResponse.new(cards: cards, next_cursor: index < 6 ? index + 1 : nil)
     end
-    iterator = StreakCRM::Internal::CursorItemIterator.new(initial_cursor: nil, cursor_field: :next_cursor, item_field: :cards) do |cursor|
+    iterator = Streak_crm::Internal::CursorItemIterator.new(initial_cursor: nil, cursor_field: :next_cursor, item_field: :cards) do |cursor|
       responses[cursor || 0]
     end
 
@@ -271,7 +271,7 @@ class CursorItemIteratorTest < Minitest::Test
 
   def test_items_iterator_can_resume_after_a_failed_page
     failed = false
-    iterator = StreakCRM::Internal::CursorItemIterator.new(initial_cursor: 0, cursor_field: :next_cursor, item_field: :cards) do |cursor|
+    iterator = Streak_crm::Internal::CursorItemIterator.new(initial_cursor: 0, cursor_field: :next_cursor, item_field: :cards) do |cursor|
       if cursor == 20 && !failed
         failed = true
         raise IOError, "temporary failure"
@@ -315,7 +315,7 @@ class CursorItemIteratorTest < Minitest::Test
   end
 
   def test_http_response_is_from_the_most_recent_request
-    iterator = StreakCRM::Internal::CursorItemIterator.new(initial_cursor: 0, cursor_field: :next_cursor, item_field: :cards) do |cursor|
+    iterator = Streak_crm::Internal::CursorItemIterator.new(initial_cursor: 0, cursor_field: :next_cursor, item_field: :cards) do |cursor|
       next_cursor = cursor + 10
       page = PageResponse.new(cards: NUMBERS[cursor...next_cursor], next_cursor: next_cursor < NUMBERS.length ? next_cursor : nil)
       [page, "response #{cursor}"]
@@ -343,7 +343,7 @@ class CursorItemIteratorTest < Minitest::Test
     payload = Struct.new(:cards, keyword_init: true)
     pagination = Struct.new(:next_cursor, keyword_init: true)
     cursors = []
-    iterator = StreakCRM::Internal::CursorItemIterator.new(
+    iterator = Streak_crm::Internal::CursorItemIterator.new(
       initial_cursor: nil,
       cursor_field: %i[pagination next_cursor],
       item_field: %i[payload cards]

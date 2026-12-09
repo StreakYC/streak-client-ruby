@@ -11,6 +11,6 @@ def add_custom_gemspec_data(spec)
 
   # spec.authors = ["Your name"]
   # spec.email = ["your.email@example.com"]
-  # spec.homepage = "https://github.com/your-org/streakcrm-ruby"
+  # spec.homepage = "https://github.com/your-org/streak_crm-ruby"
   # spec.license = "Your license"
 end

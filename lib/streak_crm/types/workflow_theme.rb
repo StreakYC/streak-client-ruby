@@ -1,0 +1,38 @@
+# frozen_string_literal: true
+
+require_relative "../../streak_crm"
+
+module Streak_crm
+  module Types
+    module WorkflowTheme
+      extend Streak_crm::Internal::Types::Enum
+
+      DEFAULT = "DEFAULT"
+      STREAK = "STREAK"
+      RAINBOW_SATURATED = "RAINBOW_SATURATED"
+      RAINBOW_FADED = "RAINBOW_FADED"
+      TRAFFIC_LIGHT_SATURATED = "TRAFFIC_LIGHT_SATURATED"
+      TRAFFIC_LIGHT_FADED = "TRAFFIC_LIGHT_FADED"
+      LAKESIDE_SATURATED = "LAKESIDE_SATURATED"
+      LAKESIDE_FADED = "LAKESIDE_FADED"
+      SUNSET_SATURATED = "SUNSET_SATURATED"
+      SUNSET_FADED = "SUNSET_FADED"
+      SUMMER_SATURATED = "SUMMER_SATURATED"
+      SUMMER_FADED = "SUMMER_FADED"
+      HALLOWEEN_SATURATED = "HALLOWEEN_SATURATED"
+      HALLOWEEN_FADED = "HALLOWEEN_FADED"
+      GREYSCALE = "GREYSCALE"
+      BLUEGREY = "BLUEGREY"
+      RED = "RED"
+      YELLOWORANGE = "YELLOWORANGE"
+      GREEN = "GREEN"
+      TEAL = "TEAL"
+      CYAN = "CYAN"
+      BLUE = "BLUE"
+      INDIGO = "INDIGO"
+      DEEPPURPLE = "DEEPPURPLE"
+      VIOLET = "VIOLET"
+      PINK = "PINK"
+    end
+  end
+end

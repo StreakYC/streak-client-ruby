@@ -2,9 +2,9 @@
 
 require "test_helper"
 
-describe StreakCRM::Errors::ResponseError do
+describe Streak_crm::Errors::ResponseError do
   it "defaults to empty headers for existing callers" do
-    error = StreakCRM::Errors::ResponseError.new("unavailable", code: 503)
+    error = Streak_crm::Errors::ResponseError.new("unavailable", code: 503)
 
     assert_empty error.headers
   end
@@ -12,7 +12,7 @@ describe StreakCRM::Errors::ResponseError do
   it "preserves response headers on status-specific errors" do
     headers = { "retry-after" => ["30"], "x-request-id" => ["req_123"], "set-cookie" => ["a=1", "b=2"] }
     body = { "message" => "unavailable" }
-    error_class = StreakCRM::Errors::ResponseError.subclass_for_code(503)
+    error_class = Streak_crm::Errors::ResponseError.subclass_for_code(503)
     error = error_class.new("unavailable", code: 503, body: body, headers: headers)
 
     assert_equal headers, error.headers
@@ -23,7 +23,7 @@ describe StreakCRM::Errors::ResponseError do
 
   it "looks up headers regardless of capitalization" do
     headers = { "Retry-After" => ["7"], "x-request-id" => ["hdr-req-1"], "set-cookie" => ["a=1", "b=2"] }
-    error = StreakCRM::Errors::ResponseError.subclass_for_code(429).new("rate limited", code: 429, headers: headers)
+    error = Streak_crm::Errors::ResponseError.subclass_for_code(429).new("rate limited", code: 429, headers: headers)
 
     assert_equal ["7"], error.headers["Retry-After"]
     assert_equal ["7"], error.headers["retry-after"]
@@ -39,7 +39,7 @@ describe StreakCRM::Errors::ResponseError do
 
   it "returns the first value of a header" do
     headers = { "retry-after" => ["7"], "set-cookie" => ["a=1", "b=2"] }
-    error = StreakCRM::Errors::ResponseError.new("rate limited", code: 429, headers: headers)
+    error = Streak_crm::Errors::ResponseError.new("rate limited", code: 429, headers: headers)
 
     assert_equal "7", error.header("Retry-After")
     assert_equal "a=1", error.header("Set-Cookie")

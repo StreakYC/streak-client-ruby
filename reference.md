@@ -1,5 +1,5 @@
 # Reference
-<details><summary><code>client.<a href="/lib/StreakCRM/client.rb">search</a>() -> StreakCRM::Types::SearchResponse</code></summary>
+<details><summary><code>client.<a href="/lib/streak_crm/client.rb">search</a>() -> Streak_crm::Types::SearchResponse</code></summary>
 <dl>
 <dd>
 
@@ -89,7 +89,7 @@ client.search
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::RequestOptions` 
+**request_options:** `Streak_crm::RequestOptions` 
     
 </dd>
 </dl>
@@ -102,7 +102,7 @@ client.search
 </details>
 
 ## API Keys
-<details><summary><code>client.api_keys.<a href="/lib/StreakCRM/api_keys/client.rb">get_api_keys</a>() -> Internal::Types::Array[StreakCRM::Types::APIKey]</code></summary>
+<details><summary><code>client.api_keys.<a href="/lib/streak_crm/api_keys/client.rb">get_api_keys</a>() -> Internal::Types::Array[Streak_crm::Types::APIKey]</code></summary>
 <dl>
 <dd>
 
@@ -160,7 +160,7 @@ client.api_keys.get_api_keys
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::APIKeys::RequestOptions` 
+**request_options:** `Streak_crm::APIKeys::RequestOptions` 
     
 </dd>
 </dl>
@@ -172,7 +172,7 @@ client.api_keys.get_api_keys
 </dl>
 </details>
 
-<details><summary><code>client.api_keys.<a href="/lib/StreakCRM/api_keys/client.rb">create_api_key</a>() -> StreakCRM::Types::APIKey</code></summary>
+<details><summary><code>client.api_keys.<a href="/lib/streak_crm/api_keys/client.rb">create_api_key</a>() -> Streak_crm::Types::APIKey</code></summary>
 <dl>
 <dd>
 
@@ -222,7 +222,7 @@ client.api_keys.create_api_key
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::APIKeys::RequestOptions` 
+**request_options:** `Streak_crm::APIKeys::RequestOptions` 
     
 </dd>
 </dl>
@@ -234,7 +234,7 @@ client.api_keys.create_api_key
 </dl>
 </details>
 
-<details><summary><code>client.api_keys.<a href="/lib/StreakCRM/api_keys/client.rb">delete_api_key</a>(api_key_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.api_keys.<a href="/lib/streak_crm/api_keys/client.rb">delete_api_key</a>(api_key_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -284,7 +284,7 @@ client.api_keys.delete_api_key(api_key_key: "apiKeyKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::APIKeys::RequestOptions` 
+**request_options:** `Streak_crm::APIKeys::RequestOptions` 
     
 </dd>
 </dl>
@@ -297,7 +297,7 @@ client.api_keys.delete_api_key(api_key_key: "apiKeyKey")
 </details>
 
 ## Boxes
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">get_box</a>(box_key:) -> StreakCRM::Types::Box</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">get_box</a>(box_key:) -> Streak_crm::Types::Box</code></summary>
 <dl>
 <dd>
 
@@ -347,7 +347,7 @@ client.boxes.get_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -359,7 +359,7 @@ client.boxes.get_box(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">update_box</a>(box_key:, request) -> StreakCRM::Types::Box</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">update_box</a>(box_key:, request) -> Streak_crm::Types::Box</code></summary>
 <dl>
 <dd>
 
@@ -433,7 +433,7 @@ client.boxes.update_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**fields:** `Internal::Types::Hash[String, StreakCRM::Types::BoxFieldInput]` — Custom field values keyed by field key. Null entries leave fields unchanged.
+**fields:** `Internal::Types::Hash[String, Streak_crm::Types::BoxFieldInput]` — Custom field values keyed by field key. Null entries leave fields unchanged.
     
 </dd>
 </dl>
@@ -441,7 +441,7 @@ client.boxes.update_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**assigned_to_sharing_entries:** `Internal::Types::Array[StreakCRM::Types::AssigneeInput]` — Users assigned to the box. An empty list removes all assignments.
+**assigned_to_sharing_entries:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users assigned to the box. An empty list removes all assignments.
     
 </dd>
 </dl>
@@ -465,7 +465,7 @@ client.boxes.update_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**contacts:** `Internal::Types::Array[StreakCRM::Types::BoxContactLinkBody]` — Contacts linked to the box. An empty list removes all contacts.
+**contacts:** `Internal::Types::Array[Streak_crm::Types::BoxContactLinkBody]` — Contacts linked to the box. An empty list removes all contacts.
     
 </dd>
 </dl>
@@ -473,7 +473,7 @@ client.boxes.update_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**organizations:** `Internal::Types::Array[StreakCRM::Types::BoxOrganizationLinkBody]` — Organizations linked to the box. An empty list removes all organizations.
+**organizations:** `Internal::Types::Array[Streak_crm::Types::BoxOrganizationLinkBody]` — Organizations linked to the box. An empty list removes all organizations.
     
 </dd>
 </dl>
@@ -497,7 +497,7 @@ client.boxes.update_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -509,7 +509,7 @@ client.boxes.update_box(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">delete_box</a>(box_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">delete_box</a>(box_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -559,7 +559,7 @@ client.boxes.delete_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -571,7 +571,7 @@ client.boxes.delete_box(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">list_box_fields</a>(box_key:) -> Internal::Types::Array[StreakCRM::Types::BoxField]</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">list_box_fields</a>(box_key:) -> Internal::Types::Array[Streak_crm::Types::BoxField]</code></summary>
 <dl>
 <dd>
 
@@ -621,7 +621,7 @@ client.boxes.list_box_fields(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -633,7 +633,7 @@ client.boxes.list_box_fields(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">update_fields</a>(box_key:, request) -> Internal::Types::Array[StreakCRM::Types::BoxField]</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">update_fields</a>(box_key:, request) -> Internal::Types::Array[Streak_crm::Types::BoxField]</code></summary>
 <dl>
 <dd>
 
@@ -696,7 +696,7 @@ client.boxes.update_fields(
 <dl>
 <dd>
 
-**request:** `Internal::Types::Array[StreakCRM::Types::BoxFieldBatchUpdateBody]` 
+**request:** `Internal::Types::Array[Streak_crm::Types::BoxFieldBatchUpdateBody]` 
     
 </dd>
 </dl>
@@ -704,7 +704,7 @@ client.boxes.update_fields(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -716,7 +716,7 @@ client.boxes.update_fields(
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">get_box_field</a>(box_key:, field_key:) -> StreakCRM::Types::BoxField</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">get_box_field</a>(box_key:, field_key:) -> Streak_crm::Types::BoxField</code></summary>
 <dl>
 <dd>
 
@@ -777,7 +777,7 @@ client.boxes.get_box_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -789,7 +789,7 @@ client.boxes.get_box_field(
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">update_field</a>(box_key:, field_key:, request) -> StreakCRM::Types::BoxField</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">update_field</a>(box_key:, field_key:, request) -> Streak_crm::Types::BoxField</code></summary>
 <dl>
 <dd>
 
@@ -858,7 +858,7 @@ client.boxes.update_field(
 <dl>
 <dd>
 
-**value:** `StreakCRM::Boxes::Types::BoxFieldUpdateBodyValue` — Field value. Omit or use null to clear the field.
+**value:** `Streak_crm::Boxes::Types::BoxFieldUpdateBodyValue` — Field value. Omit or use null to clear the field.
     
 </dd>
 </dl>
@@ -866,7 +866,7 @@ client.boxes.update_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -878,7 +878,7 @@ client.boxes.update_field(
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">get_box_markdown</a>(box_key:) -> String</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">get_box_markdown</a>(box_key:) -> String</code></summary>
 <dl>
 <dd>
 
@@ -936,7 +936,7 @@ client.boxes.get_box_markdown(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -948,7 +948,7 @@ client.boxes.get_box_markdown(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">get_recent_boxes</a>() -> StreakCRM::Types::BoxListResponse</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">get_recent_boxes</a>() -> Streak_crm::Types::BoxListResponse</code></summary>
 <dl>
 <dd>
 
@@ -998,7 +998,7 @@ client.boxes.get_recent_boxes
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1010,7 +1010,7 @@ client.boxes.get_recent_boxes
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">get_trending_boxes</a>() -> StreakCRM::Types::TrendingBoxListResponse</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">get_trending_boxes</a>() -> Streak_crm::Types::TrendingBoxListResponse</code></summary>
 <dl>
 <dd>
 
@@ -1060,7 +1060,7 @@ client.boxes.get_trending_boxes
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1072,7 +1072,7 @@ client.boxes.get_trending_boxes
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">get_timeline</a>(box_key:) -> StreakCRM::Types::BoxTimeline</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">get_timeline</a>(box_key:) -> Streak_crm::Types::BoxTimeline</code></summary>
 <dl>
 <dd>
 
@@ -1122,7 +1122,7 @@ client.boxes.get_timeline(box_key: "boxKey")
 <dl>
 <dd>
 
-**direction:** `StreakCRM::Boxes::Types::GetTimelineRequestDirection` — Chronological order: Descending (default) or Ascending, case insensitive.
+**direction:** `Streak_crm::Boxes::Types::GetTimelineRequestDirection` — Chronological order: Descending (default) or Ascending, case insensitive.
     
 </dd>
 </dl>
@@ -1154,7 +1154,7 @@ client.boxes.get_timeline(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1166,7 +1166,7 @@ client.boxes.get_timeline(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">list_contact_boxes</a>(contact_key:) -> StreakCRM::Types::BoxListResponseWithPaging</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">list_contact_boxes</a>(contact_key:) -> Streak_crm::Types::BoxListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -1224,7 +1224,7 @@ client.boxes.list_contact_boxes(contact_key: "contactKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1236,7 +1236,7 @@ client.boxes.list_contact_boxes(contact_key: "contactKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">list_organization_boxes</a>(organization_key:) -> StreakCRM::Types::BoxListResponseWithPaging</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">list_organization_boxes</a>(organization_key:) -> Streak_crm::Types::BoxListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -1294,7 +1294,7 @@ client.boxes.list_organization_boxes(organization_key: "organizationKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1306,7 +1306,7 @@ client.boxes.list_organization_boxes(organization_key: "organizationKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">list_boxes</a>(pipeline_key:) -> StreakCRM::Types::BoxListResponseWithPaging</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">list_boxes</a>(pipeline_key:) -> Streak_crm::Types::BoxListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -1364,7 +1364,7 @@ client.boxes.list_boxes(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**sort_by:** `StreakCRM::Boxes::Types::ListBoxesRequestSortBy` — Sort order; defaults to creationTimestamp.
+**sort_by:** `Streak_crm::Boxes::Types::ListBoxesRequestSortBy` — Sort order; defaults to creationTimestamp.
     
 </dd>
 </dl>
@@ -1396,7 +1396,7 @@ client.boxes.list_boxes(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1408,7 +1408,7 @@ client.boxes.list_boxes(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">create_box</a>(pipeline_key:, request) -> StreakCRM::Types::Box</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">create_box</a>(pipeline_key:, request) -> Streak_crm::Types::Box</code></summary>
 <dl>
 <dd>
 
@@ -1485,7 +1485,7 @@ client.boxes.create_box(
 <dl>
 <dd>
 
-**fields:** `Internal::Types::Hash[String, StreakCRM::Types::BoxFieldInput]` — Custom field values keyed by field key. Null entries leave fields unchanged.
+**fields:** `Internal::Types::Hash[String, Streak_crm::Types::BoxFieldInput]` — Custom field values keyed by field key. Null entries leave fields unchanged.
     
 </dd>
 </dl>
@@ -1493,7 +1493,7 @@ client.boxes.create_box(
 <dl>
 <dd>
 
-**assigned_to_sharing_entries:** `Internal::Types::Array[StreakCRM::Types::AssigneeInput]` — Users assigned to the box. An empty list removes all assignments.
+**assigned_to_sharing_entries:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users assigned to the box. An empty list removes all assignments.
     
 </dd>
 </dl>
@@ -1517,7 +1517,7 @@ client.boxes.create_box(
 <dl>
 <dd>
 
-**contacts:** `Internal::Types::Array[StreakCRM::Types::BoxContactLinkBody]` — Contacts linked to the box. An empty list removes all contacts.
+**contacts:** `Internal::Types::Array[Streak_crm::Types::BoxContactLinkBody]` — Contacts linked to the box. An empty list removes all contacts.
     
 </dd>
 </dl>
@@ -1525,7 +1525,7 @@ client.boxes.create_box(
 <dl>
 <dd>
 
-**organizations:** `Internal::Types::Array[StreakCRM::Types::BoxOrganizationLinkBody]` — Organizations linked to the box. An empty list removes all organizations.
+**organizations:** `Internal::Types::Array[Streak_crm::Types::BoxOrganizationLinkBody]` — Organizations linked to the box. An empty list removes all organizations.
     
 </dd>
 </dl>
@@ -1541,7 +1541,7 @@ client.boxes.create_box(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1553,7 +1553,7 @@ client.boxes.create_box(
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">batch_delete_boxes</a>(pipeline_key:, request) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">batch_delete_boxes</a>(pipeline_key:, request) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -1614,7 +1614,7 @@ client.boxes.batch_delete_boxes(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1626,7 +1626,7 @@ client.boxes.batch_delete_boxes(
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">batch_get_boxes</a>(pipeline_key:, request) -> StreakCRM::Types::BoxListResponse</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">batch_get_boxes</a>(pipeline_key:, request) -> Streak_crm::Types::BoxListResponse</code></summary>
 <dl>
 <dd>
 
@@ -1687,7 +1687,7 @@ client.boxes.batch_get_boxes(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1699,7 +1699,7 @@ client.boxes.batch_get_boxes(
 </dl>
 </details>
 
-<details><summary><code>client.boxes.<a href="/lib/StreakCRM/boxes/client.rb">batch_update_boxes</a>(pipeline_key:, request) -> StreakCRM::Types::BoxListResponse</code></summary>
+<details><summary><code>client.boxes.<a href="/lib/streak_crm/boxes/client.rb">batch_update_boxes</a>(pipeline_key:, request) -> Streak_crm::Types::BoxListResponse</code></summary>
 <dl>
 <dd>
 
@@ -1762,7 +1762,7 @@ client.boxes.batch_update_boxes(
 <dl>
 <dd>
 
-**request:** `Internal::Types::Array[StreakCRM::Types::BoxBatchUpdateBody]` 
+**request:** `Internal::Types::Array[Streak_crm::Types::BoxBatchUpdateBody]` 
     
 </dd>
 </dl>
@@ -1770,7 +1770,7 @@ client.boxes.batch_update_boxes(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Boxes::RequestOptions` 
+**request_options:** `Streak_crm::Boxes::RequestOptions` 
     
 </dd>
 </dl>
@@ -1783,7 +1783,7 @@ client.boxes.batch_update_boxes(
 </details>
 
 ## Pipelines
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">list_fields</a>(pipeline_key:) -> Internal::Types::Array[StreakCRM::Types::PipelineField]</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">list_fields</a>(pipeline_key:) -> Internal::Types::Array[Streak_crm::Types::PipelineField]</code></summary>
 <dl>
 <dd>
 
@@ -1833,7 +1833,7 @@ client.pipelines.list_fields(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -1845,7 +1845,7 @@ client.pipelines.list_fields(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">get_field</a>(pipeline_key:, field_key:) -> StreakCRM::Types::PipelineField</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">get_field</a>(pipeline_key:, field_key:) -> Streak_crm::Types::PipelineField</code></summary>
 <dl>
 <dd>
 
@@ -1906,7 +1906,7 @@ client.pipelines.get_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -1918,7 +1918,7 @@ client.pipelines.get_field(
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">update_field</a>(pipeline_key:, field_key:, request) -> StreakCRM::Types::PipelineField</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">update_field</a>(pipeline_key:, field_key:, request) -> Streak_crm::Types::PipelineField</code></summary>
 <dl>
 <dd>
 
@@ -2003,7 +2003,7 @@ client.pipelines.update_field(
 <dl>
 <dd>
 
-**dropdown_settings:** `StreakCRM::Types::PipelineFieldDropdownSettingsUpdate` — Dropdown options to apply.
+**dropdown_settings:** `Streak_crm::Types::PipelineFieldDropdownSettingsUpdate` — Dropdown options to apply.
     
 </dd>
 </dl>
@@ -2011,7 +2011,7 @@ client.pipelines.update_field(
 <dl>
 <dd>
 
-**tag_settings:** `StreakCRM::Types::PipelineFieldTagSettingsUpdate` — Tag options to apply.
+**tag_settings:** `Streak_crm::Types::PipelineFieldTagSettingsUpdate` — Tag options to apply.
     
 </dd>
 </dl>
@@ -2019,7 +2019,7 @@ client.pipelines.update_field(
 <dl>
 <dd>
 
-**ai_settings:** `StreakCRM::Types::PipelineFieldAiSettingsUpdate` — AI settings to update.
+**ai_settings:** `Streak_crm::Types::PipelineFieldAiSettingsUpdate` — AI settings to update.
     
 </dd>
 </dl>
@@ -2027,7 +2027,7 @@ client.pipelines.update_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2039,7 +2039,7 @@ client.pipelines.update_field(
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">delete_field</a>(pipeline_key:, field_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">delete_field</a>(pipeline_key:, field_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -2100,7 +2100,7 @@ client.pipelines.delete_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2112,7 +2112,7 @@ client.pipelines.delete_field(
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">list_pipelines</a>() -> StreakCRM::Types::PipelineListResponseWithPaging</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">list_pipelines</a>() -> Streak_crm::Types::PipelineListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -2178,7 +2178,7 @@ client.pipelines.list_pipelines
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2190,7 +2190,7 @@ client.pipelines.list_pipelines
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">create_pipeline</a>(request) -> StreakCRM::Types::Pipeline</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">create_pipeline</a>(request) -> Streak_crm::Types::Pipeline</code></summary>
 <dl>
 <dd>
 
@@ -2284,7 +2284,7 @@ client.pipelines.create_pipeline(
 <dl>
 <dd>
 
-**fields:** `Internal::Types::Array[StreakCRM::Types::PipelineFieldCreate]` — Fields to create in the pipeline.
+**fields:** `Internal::Types::Array[Streak_crm::Types::PipelineFieldCreate]` — Fields to create in the pipeline.
     
 </dd>
 </dl>
@@ -2308,7 +2308,7 @@ client.pipelines.create_pipeline(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2320,7 +2320,7 @@ client.pipelines.create_pipeline(
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">get_pipeline</a>(pipeline_key:) -> StreakCRM::Types::Pipeline</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">get_pipeline</a>(pipeline_key:) -> Streak_crm::Types::Pipeline</code></summary>
 <dl>
 <dd>
 
@@ -2370,7 +2370,7 @@ client.pipelines.get_pipeline(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2382,7 +2382,7 @@ client.pipelines.get_pipeline(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">update_pipeline</a>(pipeline_key:, request) -> StreakCRM::Types::Pipeline</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">update_pipeline</a>(pipeline_key:, request) -> Streak_crm::Types::Pipeline</code></summary>
 <dl>
 <dd>
 
@@ -2488,7 +2488,7 @@ client.pipelines.update_pipeline(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**custom_permission_sets:** `Internal::Types::Hash[String, StreakCRM::Types::PipelinePermissionSetInput]` — Replacement custom permission sets. Omit to keep existing sets.
+**custom_permission_sets:** `Internal::Types::Hash[String, Streak_crm::Types::PipelinePermissionSetInput]` — Replacement custom permission sets. Omit to keep existing sets.
     
 </dd>
 </dl>
@@ -2504,7 +2504,7 @@ client.pipelines.update_pipeline(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**acl_entries:** `Internal::Types::Array[StreakCRM::Types::PipelineSharingEntryInput]` — Replacement sharing entries. Omit to keep existing sharing; an empty list is invalid.
+**acl_entries:** `Internal::Types::Array[Streak_crm::Types::PipelineSharingEntryInput]` — Replacement sharing entries. Omit to keep existing sharing; an empty list is invalid.
     
 </dd>
 </dl>
@@ -2512,7 +2512,7 @@ client.pipelines.update_pipeline(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2524,7 +2524,7 @@ client.pipelines.update_pipeline(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">delete_pipeline</a>(pipeline_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">delete_pipeline</a>(pipeline_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -2574,7 +2574,7 @@ client.pipelines.delete_pipeline(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2586,7 +2586,7 @@ client.pipelines.delete_pipeline(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.pipelines.<a href="/lib/StreakCRM/pipelines/client.rb">create_field</a>(pipeline_key:, request) -> StreakCRM::Types::PipelineField</code></summary>
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">create_field</a>(pipeline_key:, request) -> Streak_crm::Types::PipelineField</code></summary>
 <dl>
 <dd>
 
@@ -2640,7 +2640,7 @@ client.pipelines.create_field(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::PipelineFieldCreate` 
+**request:** `Streak_crm::Types::PipelineFieldCreate` 
     
 </dd>
 </dl>
@@ -2648,7 +2648,7 @@ client.pipelines.create_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Pipelines::RequestOptions` 
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
     
 </dd>
 </dl>
@@ -2661,7 +2661,7 @@ client.pipelines.create_field(
 </details>
 
 ## Users
-<details><summary><code>client.users.<a href="/lib/StreakCRM/users/client.rb">get_current_user</a>() -> StreakCRM::Types::User</code></summary>
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">get_current_user</a>() -> Streak_crm::Types::User</code></summary>
 <dl>
 <dd>
 
@@ -2703,7 +2703,7 @@ client.users.get_current_user
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Users::RequestOptions` 
+**request_options:** `Streak_crm::Users::RequestOptions` 
     
 </dd>
 </dl>
@@ -2715,7 +2715,7 @@ client.users.get_current_user
 </dl>
 </details>
 
-<details><summary><code>client.users.<a href="/lib/StreakCRM/users/client.rb">get_user</a>(user_key:) -> StreakCRM::Types::User</code></summary>
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">get_user</a>(user_key:) -> Streak_crm::Types::User</code></summary>
 <dl>
 <dd>
 
@@ -2765,7 +2765,7 @@ client.users.get_user(user_key: "userKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Users::RequestOptions` 
+**request_options:** `Streak_crm::Users::RequestOptions` 
     
 </dd>
 </dl>
@@ -2777,7 +2777,7 @@ client.users.get_user(user_key: "userKey")
 </dl>
 </details>
 
-<details><summary><code>client.users.<a href="/lib/StreakCRM/users/client.rb">update_user</a>(user_key:, request) -> StreakCRM::Types::User</code></summary>
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">update_user</a>(user_key:, request) -> Streak_crm::Types::User</code></summary>
 <dl>
 <dd>
 
@@ -2851,7 +2851,7 @@ client.users.update_user(user_key: "userKey")
 <dl>
 <dd>
 
-**avatar_icon:** `StreakCRM::Types::ColoredIconBody` — Avatar icon for agent users.
+**avatar_icon:** `Streak_crm::Types::ColoredIconBody` — Avatar icon for agent users.
     
 </dd>
 </dl>
@@ -2883,7 +2883,7 @@ client.users.update_user(user_key: "userKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Users::RequestOptions` 
+**request_options:** `Streak_crm::Users::RequestOptions` 
     
 </dd>
 </dl>
@@ -2895,7 +2895,7 @@ client.users.update_user(user_key: "userKey")
 </dl>
 </details>
 
-<details><summary><code>client.users.<a href="/lib/StreakCRM/users/client.rb">get_users_on_team</a>(team_key:) -> StreakCRM::Types::UserListResponseWithPaging</code></summary>
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">get_users_on_team</a>(team_key:) -> Streak_crm::Types::UserListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -2945,7 +2945,7 @@ client.users.get_users_on_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Users::RequestOptions` 
+**request_options:** `Streak_crm::Users::RequestOptions` 
     
 </dd>
 </dl>
@@ -2957,7 +2957,7 @@ client.users.get_users_on_team(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.users.<a href="/lib/StreakCRM/users/client.rb">get_user_settings</a>() -> StreakCRM::Types::UserSettings</code></summary>
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">get_user_settings</a>() -> Streak_crm::Types::UserSettings</code></summary>
 <dl>
 <dd>
 
@@ -2999,7 +2999,7 @@ client.users.get_user_settings
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Users::RequestOptions` 
+**request_options:** `Streak_crm::Users::RequestOptions` 
     
 </dd>
 </dl>
@@ -3011,7 +3011,7 @@ client.users.get_user_settings
 </dl>
 </details>
 
-<details><summary><code>client.users.<a href="/lib/StreakCRM/users/client.rb">update_user_settings</a>(request) -> StreakCRM::Types::UserSettings</code></summary>
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">update_user_settings</a>(request) -> Streak_crm::Types::UserSettings</code></summary>
 <dl>
 <dd>
 
@@ -3061,7 +3061,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**list_indicator_type:** `Internal::Types::Array[StreakCRM::Types::ListIndicator]` — Information shown in the box indicator on Gmail thread rows.
+**list_indicator_type:** `Internal::Types::Array[Streak_crm::Types::ListIndicator]` — Information shown in the box indicator on Gmail thread rows.
     
 </dd>
 </dl>
@@ -3085,7 +3085,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**pipeline_shared:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when a pipeline is shared with the user.
+**pipeline_shared:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when a pipeline is shared with the user.
     
 </dd>
 </dl>
@@ -3101,7 +3101,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**followed_box_stage_change:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when a followed box changes stage. Ignored while followedBox is false.
+**followed_box_stage_change:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when a followed box changes stage. Ignored while followedBox is false.
     
 </dd>
 </dl>
@@ -3109,7 +3109,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**followed_box_new_comment:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify about new comments on followed boxes. Ignored while followedBox is false.
+**followed_box_new_comment:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify about new comments on followed boxes. Ignored while followedBox is false.
     
 </dd>
 </dl>
@@ -3117,7 +3117,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**followed_assigned_to_me:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when a box or task is assigned to the user. Ignored while followedBox is false.
+**followed_assigned_to_me:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when a box or task is assigned to the user. Ignored while followedBox is false.
     
 </dd>
 </dl>
@@ -3125,7 +3125,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**followed_assigned_to_self:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when the user assigns a box or task to themselves. Ignored while followedBox is false.
+**followed_assigned_to_self:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when the user assigns a box or task to themselves. Ignored while followedBox is false.
     
 </dd>
 </dl>
@@ -3133,7 +3133,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**followed_box_data_change:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify about data changes on followed boxes. Ignored while followedBox is false.
+**followed_box_data_change:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify about data changes on followed boxes. Ignored while followedBox is false.
     
 </dd>
 </dl>
@@ -3149,7 +3149,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**any_box_stage_change:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when any box changes stage. Ignored while anyBox is false.
+**any_box_stage_change:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when any box changes stage. Ignored while anyBox is false.
     
 </dd>
 </dl>
@@ -3157,7 +3157,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**any_box_new_comment:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify about new comments on any box. Ignored while anyBox is false.
+**any_box_new_comment:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify about new comments on any box. Ignored while anyBox is false.
     
 </dd>
 </dl>
@@ -3165,7 +3165,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**any_box_data_change:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify about data changes on any box. Ignored while anyBox is false.
+**any_box_data_change:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify about data changes on any box. Ignored while anyBox is false.
     
 </dd>
 </dl>
@@ -3173,7 +3173,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**new_box:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when a new box is created.
+**new_box:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when a new box is created.
     
 </dd>
 </dl>
@@ -3181,7 +3181,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**tasks:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when tasks are due.
+**tasks:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when tasks are due.
     
 </dd>
 </dl>
@@ -3189,7 +3189,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**tasks_completed:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when others complete tasks the user created.
+**tasks_completed:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when others complete tasks the user created.
     
 </dd>
 </dl>
@@ -3197,7 +3197,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**meetings:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify about new call logs and meeting notes.
+**meetings:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify about new call logs and meeting notes.
     
 </dd>
 </dl>
@@ -3205,7 +3205,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**import_job_status:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify when a pipeline import completes.
+**import_job_status:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify when a pipeline import completes.
     
 </dd>
 </dl>
@@ -3213,7 +3213,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**first_tracked_thread_read:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify the first time a tracked email is read.
+**first_tracked_thread_read:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify the first time a tracked email is read.
     
 </dd>
 </dl>
@@ -3221,7 +3221,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**first_tracked_thread_click:** `Internal::Types::Array[StreakCRM::Types::NotificationChannel]` — Notify the first time a tracked email is clicked.
+**first_tracked_thread_click:** `Internal::Types::Array[Streak_crm::Types::NotificationChannel]` — Notify the first time a tracked email is clicked.
     
 </dd>
 </dl>
@@ -3229,7 +3229,7 @@ client.users.update_user_settings
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Users::RequestOptions` 
+**request_options:** `Streak_crm::Users::RequestOptions` 
     
 </dd>
 </dl>
@@ -3242,7 +3242,7 @@ client.users.update_user_settings
 </details>
 
 ## Comments
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">get_comments</a>(box_key:) -> StreakCRM::Types::CommentListResponseWithPaging</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">get_comments</a>(box_key:) -> Streak_crm::Types::CommentListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -3292,7 +3292,7 @@ client.comments.get_comments(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3304,7 +3304,7 @@ client.comments.get_comments(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">create_comment</a>(box_key:, request) -> StreakCRM::Types::Comment</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">create_comment</a>(box_key:, request) -> Streak_crm::Types::Comment</code></summary>
 <dl>
 <dd>
 
@@ -3365,7 +3365,7 @@ client.comments.create_comment(
 <dl>
 <dd>
 
-**mentions:** `Internal::Types::Array[StreakCRM::Types::CommentMentionBody]` — Mention ranges in the comment text.
+**mentions:** `Internal::Types::Array[Streak_crm::Types::CommentMentionBody]` — Mention ranges in the comment text.
     
 </dd>
 </dl>
@@ -3397,7 +3397,7 @@ client.comments.create_comment(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3409,7 +3409,7 @@ client.comments.create_comment(
 </dl>
 </details>
 
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">get_comment</a>(comment_key:) -> StreakCRM::Types::Comment</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">get_comment</a>(comment_key:) -> Streak_crm::Types::Comment</code></summary>
 <dl>
 <dd>
 
@@ -3459,7 +3459,7 @@ client.comments.get_comment(comment_key: "commentKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3471,7 +3471,7 @@ client.comments.get_comment(comment_key: "commentKey")
 </dl>
 </details>
 
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">update_comment</a>(comment_key:, request) -> StreakCRM::Types::Comment</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">update_comment</a>(comment_key:, request) -> Streak_crm::Types::Comment</code></summary>
 <dl>
 <dd>
 
@@ -3529,7 +3529,7 @@ client.comments.update_comment(comment_key: "commentKey")
 <dl>
 <dd>
 
-**mentions:** `Internal::Types::Array[StreakCRM::Types::CommentMentionBody]` — New mention ranges for the comment text. Omit this field to keep existing mentions unchanged.
+**mentions:** `Internal::Types::Array[Streak_crm::Types::CommentMentionBody]` — New mention ranges for the comment text. Omit this field to keep existing mentions unchanged.
     
 </dd>
 </dl>
@@ -3537,7 +3537,7 @@ client.comments.update_comment(comment_key: "commentKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3549,7 +3549,7 @@ client.comments.update_comment(comment_key: "commentKey")
 </dl>
 </details>
 
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">delete_comment</a>(comment_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">delete_comment</a>(comment_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -3599,7 +3599,7 @@ client.comments.delete_comment(comment_key: "commentKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3611,7 +3611,7 @@ client.comments.delete_comment(comment_key: "commentKey")
 </dl>
 </details>
 
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">react_to_comment</a>(comment_key:, request) -> StreakCRM::Types::Comment</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">react_to_comment</a>(comment_key:, request) -> Streak_crm::Types::Comment</code></summary>
 <dl>
 <dd>
 
@@ -3664,7 +3664,7 @@ client.comments.react_to_comment(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::CommentReactionBody` 
+**request:** `Streak_crm::Types::CommentReactionBody` 
     
 </dd>
 </dl>
@@ -3672,7 +3672,7 @@ client.comments.react_to_comment(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3684,7 +3684,7 @@ client.comments.react_to_comment(
 </dl>
 </details>
 
-<details><summary><code>client.comments.<a href="/lib/StreakCRM/comments/client.rb">unreact_to_comment</a>(comment_key:, request) -> StreakCRM::Types::Comment</code></summary>
+<details><summary><code>client.comments.<a href="/lib/streak_crm/comments/client.rb">unreact_to_comment</a>(comment_key:, request) -> Streak_crm::Types::Comment</code></summary>
 <dl>
 <dd>
 
@@ -3737,7 +3737,7 @@ client.comments.unreact_to_comment(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::CommentReactionBody` 
+**request:** `Streak_crm::Types::CommentReactionBody` 
     
 </dd>
 </dl>
@@ -3745,7 +3745,7 @@ client.comments.unreact_to_comment(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Comments::RequestOptions` 
+**request_options:** `Streak_crm::Comments::RequestOptions` 
     
 </dd>
 </dl>
@@ -3758,7 +3758,7 @@ client.comments.unreact_to_comment(
 </details>
 
 ## Meetings
-<details><summary><code>client.meetings.<a href="/lib/StreakCRM/meetings/client.rb">get_meetings</a>(box_key:) -> StreakCRM::Types::MeetingListResponseWithPaging</code></summary>
+<details><summary><code>client.meetings.<a href="/lib/streak_crm/meetings/client.rb">get_meetings</a>(box_key:) -> Streak_crm::Types::MeetingListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -3824,7 +3824,7 @@ client.meetings.get_meetings(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Meetings::RequestOptions` 
+**request_options:** `Streak_crm::Meetings::RequestOptions` 
     
 </dd>
 </dl>
@@ -3836,7 +3836,7 @@ client.meetings.get_meetings(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.meetings.<a href="/lib/StreakCRM/meetings/client.rb">create_meeting</a>(box_key:, request) -> StreakCRM::Types::Meeting</code></summary>
+<details><summary><code>client.meetings.<a href="/lib/streak_crm/meetings/client.rb">create_meeting</a>(box_key:, request) -> Streak_crm::Types::Meeting</code></summary>
 <dl>
 <dd>
 
@@ -3890,7 +3890,7 @@ client.meetings.create_meeting(
 <dl>
 <dd>
 
-**meeting_type:** `StreakCRM::Types::MeetingType` — Meeting type.
+**meeting_type:** `Streak_crm::Types::MeetingType` — Meeting type.
     
 </dd>
 </dl>
@@ -3938,7 +3938,7 @@ client.meetings.create_meeting(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Meetings::RequestOptions` 
+**request_options:** `Streak_crm::Meetings::RequestOptions` 
     
 </dd>
 </dl>
@@ -3950,7 +3950,7 @@ client.meetings.create_meeting(
 </dl>
 </details>
 
-<details><summary><code>client.meetings.<a href="/lib/StreakCRM/meetings/client.rb">get_meeting</a>(meeting_key:) -> StreakCRM::Types::Meeting</code></summary>
+<details><summary><code>client.meetings.<a href="/lib/streak_crm/meetings/client.rb">get_meeting</a>(meeting_key:) -> Streak_crm::Types::Meeting</code></summary>
 <dl>
 <dd>
 
@@ -4000,7 +4000,7 @@ client.meetings.get_meeting(meeting_key: "meetingKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Meetings::RequestOptions` 
+**request_options:** `Streak_crm::Meetings::RequestOptions` 
     
 </dd>
 </dl>
@@ -4012,7 +4012,7 @@ client.meetings.get_meeting(meeting_key: "meetingKey")
 </dl>
 </details>
 
-<details><summary><code>client.meetings.<a href="/lib/StreakCRM/meetings/client.rb">update_meeting</a>(meeting_key:, request) -> StreakCRM::Types::Meeting</code></summary>
+<details><summary><code>client.meetings.<a href="/lib/streak_crm/meetings/client.rb">update_meeting</a>(meeting_key:, request) -> Streak_crm::Types::Meeting</code></summary>
 <dl>
 <dd>
 
@@ -4110,7 +4110,7 @@ client.meetings.update_meeting(meeting_key: "meetingKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Meetings::RequestOptions` 
+**request_options:** `Streak_crm::Meetings::RequestOptions` 
     
 </dd>
 </dl>
@@ -4122,7 +4122,7 @@ client.meetings.update_meeting(meeting_key: "meetingKey")
 </dl>
 </details>
 
-<details><summary><code>client.meetings.<a href="/lib/StreakCRM/meetings/client.rb">delete_meeting</a>(meeting_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.meetings.<a href="/lib/streak_crm/meetings/client.rb">delete_meeting</a>(meeting_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -4172,7 +4172,7 @@ client.meetings.delete_meeting(meeting_key: "meetingKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Meetings::RequestOptions` 
+**request_options:** `Streak_crm::Meetings::RequestOptions` 
     
 </dd>
 </dl>
@@ -4185,7 +4185,7 @@ client.meetings.delete_meeting(meeting_key: "meetingKey")
 </details>
 
 ## Tasks
-<details><summary><code>client.tasks.<a href="/lib/StreakCRM/tasks/client.rb">get_tasks_for_box</a>(box_key:) -> StreakCRM::Types::TaskListResponseWithPaging</code></summary>
+<details><summary><code>client.tasks.<a href="/lib/streak_crm/tasks/client.rb">get_tasks_for_box</a>(box_key:) -> Streak_crm::Types::TaskListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -4251,7 +4251,7 @@ client.tasks.get_tasks_for_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Tasks::RequestOptions` 
+**request_options:** `Streak_crm::Tasks::RequestOptions` 
     
 </dd>
 </dl>
@@ -4263,7 +4263,7 @@ client.tasks.get_tasks_for_box(box_key: "boxKey")
 </dl>
 </details>
 
-<details><summary><code>client.tasks.<a href="/lib/StreakCRM/tasks/client.rb">create_task</a>(box_key:, request) -> StreakCRM::Types::Task</code></summary>
+<details><summary><code>client.tasks.<a href="/lib/streak_crm/tasks/client.rb">create_task</a>(box_key:, request) -> Streak_crm::Types::Task</code></summary>
 <dl>
 <dd>
 
@@ -4332,7 +4332,7 @@ client.tasks.create_task(
 <dl>
 <dd>
 
-**assigned_to:** `Internal::Types::Array[StreakCRM::Types::AssigneeInput]` — Users to assign to this task. Omit to assign the task to the creator.
+**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users to assign to this task. Omit to assign the task to the creator.
     
 </dd>
 </dl>
@@ -4372,7 +4372,7 @@ client.tasks.create_task(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Tasks::RequestOptions` 
+**request_options:** `Streak_crm::Tasks::RequestOptions` 
     
 </dd>
 </dl>
@@ -4384,7 +4384,7 @@ client.tasks.create_task(
 </dl>
 </details>
 
-<details><summary><code>client.tasks.<a href="/lib/StreakCRM/tasks/client.rb">get_assigned_tasks</a>() -> StreakCRM::Types::TaskListResponseWithPaging</code></summary>
+<details><summary><code>client.tasks.<a href="/lib/streak_crm/tasks/client.rb">get_assigned_tasks</a>() -> Streak_crm::Types::TaskListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -4474,7 +4474,7 @@ client.tasks.get_assigned_tasks
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Tasks::RequestOptions` 
+**request_options:** `Streak_crm::Tasks::RequestOptions` 
     
 </dd>
 </dl>
@@ -4486,7 +4486,7 @@ client.tasks.get_assigned_tasks
 </dl>
 </details>
 
-<details><summary><code>client.tasks.<a href="/lib/StreakCRM/tasks/client.rb">get_task</a>(task_key:) -> StreakCRM::Types::Task</code></summary>
+<details><summary><code>client.tasks.<a href="/lib/streak_crm/tasks/client.rb">get_task</a>(task_key:) -> Streak_crm::Types::Task</code></summary>
 <dl>
 <dd>
 
@@ -4536,7 +4536,7 @@ client.tasks.get_task(task_key: "taskKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Tasks::RequestOptions` 
+**request_options:** `Streak_crm::Tasks::RequestOptions` 
     
 </dd>
 </dl>
@@ -4548,7 +4548,7 @@ client.tasks.get_task(task_key: "taskKey")
 </dl>
 </details>
 
-<details><summary><code>client.tasks.<a href="/lib/StreakCRM/tasks/client.rb">update_task</a>(task_key:, request) -> StreakCRM::Types::Task</code></summary>
+<details><summary><code>client.tasks.<a href="/lib/streak_crm/tasks/client.rb">update_task</a>(task_key:, request) -> Streak_crm::Types::Task</code></summary>
 <dl>
 <dd>
 
@@ -4622,7 +4622,7 @@ client.tasks.update_task(task_key: "taskKey")
 <dl>
 <dd>
 
-**assigned_to:** `Internal::Types::Array[StreakCRM::Types::AssigneeInput]` — Replacement users assigned to this task. Omit this field to keep existing assignees unchanged.
+**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Replacement users assigned to this task. Omit this field to keep existing assignees unchanged.
     
 </dd>
 </dl>
@@ -4654,7 +4654,7 @@ client.tasks.update_task(task_key: "taskKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Tasks::RequestOptions` 
+**request_options:** `Streak_crm::Tasks::RequestOptions` 
     
 </dd>
 </dl>
@@ -4666,7 +4666,7 @@ client.tasks.update_task(task_key: "taskKey")
 </dl>
 </details>
 
-<details><summary><code>client.tasks.<a href="/lib/StreakCRM/tasks/client.rb">delete_task</a>(task_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.tasks.<a href="/lib/streak_crm/tasks/client.rb">delete_task</a>(task_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -4716,7 +4716,7 @@ client.tasks.delete_task(task_key: "taskKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Tasks::RequestOptions` 
+**request_options:** `Streak_crm::Tasks::RequestOptions` 
     
 </dd>
 </dl>
@@ -4729,7 +4729,7 @@ client.tasks.delete_task(task_key: "taskKey")
 </details>
 
 ## Contacts
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">get_contacts</a>(request) -> Internal::Types::Hash[String, StreakCRM::Types::Contact]</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">get_contacts</a>(request) -> Internal::Types::Hash[String, Streak_crm::Types::Contact]</code></summary>
 <dl>
 <dd>
 
@@ -4779,7 +4779,7 @@ client.contacts.get_contacts(request: ["string"])
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -4791,7 +4791,7 @@ client.contacts.get_contacts(request: ["string"])
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">get_contact</a>(contact_key:) -> StreakCRM::Types::Contact</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">get_contact</a>(contact_key:) -> Streak_crm::Types::Contact</code></summary>
 <dl>
 <dd>
 
@@ -4841,7 +4841,7 @@ client.contacts.get_contact(contact_key: "contactKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -4853,7 +4853,7 @@ client.contacts.get_contact(contact_key: "contactKey")
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">update_contact</a>(contact_key:, request) -> StreakCRM::Types::Contact</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">update_contact</a>(contact_key:, request) -> Streak_crm::Types::Contact</code></summary>
 <dl>
 <dd>
 
@@ -5015,7 +5015,7 @@ client.contacts.update_contact(contact_key: "contactKey")
 <dl>
 <dd>
 
-**contact_links:** `Internal::Types::Array[StreakCRM::Types::ContactLinkInput]` — Replacement links to contacts; an empty list removes the links.
+**contact_links:** `Internal::Types::Array[Streak_crm::Types::ContactLinkInput]` — Replacement links to contacts; an empty list removes the links.
     
 </dd>
 </dl>
@@ -5023,7 +5023,7 @@ client.contacts.update_contact(contact_key: "contactKey")
 <dl>
 <dd>
 
-**org_links:** `Internal::Types::Array[StreakCRM::Types::OrganizationLinkInput]` — Replacement links to organizations; an empty list removes the links.
+**org_links:** `Internal::Types::Array[Streak_crm::Types::OrganizationLinkInput]` — Replacement links to organizations; an empty list removes the links.
     
 </dd>
 </dl>
@@ -5031,7 +5031,7 @@ client.contacts.update_contact(contact_key: "contactKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5043,7 +5043,7 @@ client.contacts.update_contact(contact_key: "contactKey")
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">delete_contact</a>(contact_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">delete_contact</a>(contact_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -5093,7 +5093,7 @@ client.contacts.delete_contact(contact_key: "contactKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5105,7 +5105,7 @@ client.contacts.delete_contact(contact_key: "contactKey")
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">list_contacts</a>(team_key:) -> StreakCRM::Types::ContactPage</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">list_contacts</a>(team_key:) -> Streak_crm::Types::ContactPage</code></summary>
 <dl>
 <dd>
 
@@ -5182,7 +5182,7 @@ client.contacts.list_contacts(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5194,7 +5194,7 @@ client.contacts.list_contacts(
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">create_contact</a>(team_key:, request) -> StreakCRM::Types::Contact</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">create_contact</a>(team_key:, request) -> Streak_crm::Types::Contact</code></summary>
 <dl>
 <dd>
 
@@ -5356,7 +5356,7 @@ client.contacts.create_contact(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5368,7 +5368,7 @@ client.contacts.create_contact(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">list_contact_fields</a>(team_key:) -> Internal::Types::Hash[String, StreakCRM::Types::TeamField]</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">list_contact_fields</a>(team_key:) -> Internal::Types::Hash[String, Streak_crm::Types::TeamField]</code></summary>
 <dl>
 <dd>
 
@@ -5418,7 +5418,7 @@ client.contacts.list_contact_fields(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5430,7 +5430,7 @@ client.contacts.list_contact_fields(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">create_contact_field</a>(team_key:, request) -> StreakCRM::Types::TeamField</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">create_contact_field</a>(team_key:, request) -> Streak_crm::Types::TeamField</code></summary>
 <dl>
 <dd>
 
@@ -5484,7 +5484,7 @@ client.contacts.create_contact_field(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::DirectoryFieldBody` 
+**request:** `Streak_crm::Types::DirectoryFieldBody` 
     
 </dd>
 </dl>
@@ -5492,7 +5492,7 @@ client.contacts.create_contact_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5504,7 +5504,7 @@ client.contacts.create_contact_field(
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">get_contact_field</a>(team_key:, field_key:) -> StreakCRM::Types::TeamField</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">get_contact_field</a>(team_key:, field_key:) -> Streak_crm::Types::TeamField</code></summary>
 <dl>
 <dd>
 
@@ -5565,7 +5565,7 @@ client.contacts.get_contact_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5577,7 +5577,7 @@ client.contacts.get_contact_field(
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">update_contact_field</a>(team_key:, field_key:, request) -> StreakCRM::Types::TeamField</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">update_contact_field</a>(team_key:, field_key:, request) -> Streak_crm::Types::TeamField</code></summary>
 <dl>
 <dd>
 
@@ -5640,7 +5640,7 @@ client.contacts.update_contact_field(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::DirectoryFieldBody` 
+**request:** `Streak_crm::Types::DirectoryFieldBody` 
     
 </dd>
 </dl>
@@ -5648,7 +5648,7 @@ client.contacts.update_contact_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5660,7 +5660,7 @@ client.contacts.update_contact_field(
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">delete_contact_field</a>(team_key:, field_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">delete_contact_field</a>(team_key:, field_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -5721,7 +5721,7 @@ client.contacts.delete_contact_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5733,7 +5733,7 @@ client.contacts.delete_contact_field(
 </dl>
 </details>
 
-<details><summary><code>client.contacts.<a href="/lib/StreakCRM/contacts/client.rb">update_contact_field_value</a>(team_key:, contact_key:, field_key:, request) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.contacts.<a href="/lib/streak_crm/contacts/client.rb">update_contact_field_value</a>(team_key:, contact_key:, field_key:, request) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -5804,7 +5804,7 @@ client.contacts.update_contact_field_value(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::DirectoryFieldValueUpdateBody` 
+**request:** `Streak_crm::Types::DirectoryFieldValueUpdateBody` 
     
 </dd>
 </dl>
@@ -5812,7 +5812,7 @@ client.contacts.update_contact_field_value(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Contacts::RequestOptions` 
+**request_options:** `Streak_crm::Contacts::RequestOptions` 
     
 </dd>
 </dl>
@@ -5825,7 +5825,7 @@ client.contacts.update_contact_field_value(
 </details>
 
 ## Organizations
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">get_organizations</a>(request) -> Internal::Types::Hash[String, StreakCRM::Types::Organization]</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">get_organizations</a>(request) -> Internal::Types::Hash[String, Streak_crm::Types::Organization]</code></summary>
 <dl>
 <dd>
 
@@ -5875,7 +5875,7 @@ client.organizations.get_organizations(request: ["string"])
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -5887,7 +5887,7 @@ client.organizations.get_organizations(request: ["string"])
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">get_organization</a>(organization_key:) -> StreakCRM::Types::Organization</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">get_organization</a>(organization_key:) -> Streak_crm::Types::Organization</code></summary>
 <dl>
 <dd>
 
@@ -5937,7 +5937,7 @@ client.organizations.get_organization(organization_key: "organizationKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -5949,7 +5949,7 @@ client.organizations.get_organization(organization_key: "organizationKey")
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">update_organization</a>(organization_key:, request) -> StreakCRM::Types::Organization</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">update_organization</a>(organization_key:, request) -> Streak_crm::Types::Organization</code></summary>
 <dl>
 <dd>
 
@@ -6095,7 +6095,7 @@ client.organizations.update_organization(organization_key: "organizationKey")
 <dl>
 <dd>
 
-**contact_links:** `Internal::Types::Array[StreakCRM::Types::ContactLinkInput]` — Replacement contact relationships. An empty list removes existing relationships.
+**contact_links:** `Internal::Types::Array[Streak_crm::Types::ContactLinkInput]` — Replacement contact relationships. An empty list removes existing relationships.
     
 </dd>
 </dl>
@@ -6103,7 +6103,7 @@ client.organizations.update_organization(organization_key: "organizationKey")
 <dl>
 <dd>
 
-**org_links:** `Internal::Types::Array[StreakCRM::Types::OrganizationLinkInput]` — Replacement organization relationships. An empty list removes existing relationships.
+**org_links:** `Internal::Types::Array[Streak_crm::Types::OrganizationLinkInput]` — Replacement organization relationships. An empty list removes existing relationships.
     
 </dd>
 </dl>
@@ -6119,7 +6119,7 @@ client.organizations.update_organization(organization_key: "organizationKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6131,7 +6131,7 @@ client.organizations.update_organization(organization_key: "organizationKey")
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">delete_organization</a>(organization_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">delete_organization</a>(organization_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -6181,7 +6181,7 @@ client.organizations.delete_organization(organization_key: "organizationKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6193,7 +6193,7 @@ client.organizations.delete_organization(organization_key: "organizationKey")
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">list_organizations</a>(team_key:) -> StreakCRM::Types::OrganizationPage</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">list_organizations</a>(team_key:) -> Streak_crm::Types::OrganizationPage</code></summary>
 <dl>
 <dd>
 
@@ -6259,7 +6259,7 @@ client.organizations.list_organizations(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6271,7 +6271,7 @@ client.organizations.list_organizations(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">create_organization</a>(team_key:, request) -> StreakCRM::Types::Organization</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">create_organization</a>(team_key:, request) -> Streak_crm::Types::Organization</code></summary>
 <dl>
 <dd>
 
@@ -6425,7 +6425,7 @@ client.organizations.create_organization(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6437,7 +6437,7 @@ client.organizations.create_organization(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">list_organization_fields</a>(team_key:) -> Internal::Types::Hash[String, StreakCRM::Types::TeamField]</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">list_organization_fields</a>(team_key:) -> Internal::Types::Hash[String, Streak_crm::Types::TeamField]</code></summary>
 <dl>
 <dd>
 
@@ -6487,7 +6487,7 @@ client.organizations.list_organization_fields(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6499,7 +6499,7 @@ client.organizations.list_organization_fields(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">create_organization_field</a>(team_key:, request) -> StreakCRM::Types::TeamField</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">create_organization_field</a>(team_key:, request) -> Streak_crm::Types::TeamField</code></summary>
 <dl>
 <dd>
 
@@ -6553,7 +6553,7 @@ client.organizations.create_organization_field(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::DirectoryFieldBody` 
+**request:** `Streak_crm::Types::DirectoryFieldBody` 
     
 </dd>
 </dl>
@@ -6561,7 +6561,7 @@ client.organizations.create_organization_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6573,7 +6573,7 @@ client.organizations.create_organization_field(
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">get_organization_field</a>(team_key:, field_key:) -> StreakCRM::Types::TeamField</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">get_organization_field</a>(team_key:, field_key:) -> Streak_crm::Types::TeamField</code></summary>
 <dl>
 <dd>
 
@@ -6634,7 +6634,7 @@ client.organizations.get_organization_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6646,7 +6646,7 @@ client.organizations.get_organization_field(
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">update_organization_field</a>(team_key:, field_key:, request) -> StreakCRM::Types::TeamField</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">update_organization_field</a>(team_key:, field_key:, request) -> Streak_crm::Types::TeamField</code></summary>
 <dl>
 <dd>
 
@@ -6709,7 +6709,7 @@ client.organizations.update_organization_field(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::DirectoryFieldBody` 
+**request:** `Streak_crm::Types::DirectoryFieldBody` 
     
 </dd>
 </dl>
@@ -6717,7 +6717,7 @@ client.organizations.update_organization_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6729,7 +6729,7 @@ client.organizations.update_organization_field(
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">delete_organization_field</a>(team_key:, field_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">delete_organization_field</a>(team_key:, field_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -6790,7 +6790,7 @@ client.organizations.delete_organization_field(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6802,7 +6802,7 @@ client.organizations.delete_organization_field(
 </dl>
 </details>
 
-<details><summary><code>client.organizations.<a href="/lib/StreakCRM/organizations/client.rb">update_organization_field_value</a>(team_key:, organization_key:, field_key:, request) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.organizations.<a href="/lib/streak_crm/organizations/client.rb">update_organization_field_value</a>(team_key:, organization_key:, field_key:, request) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -6873,7 +6873,7 @@ client.organizations.update_organization_field_value(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::DirectoryFieldValueUpdateBody` 
+**request:** `Streak_crm::Types::DirectoryFieldValueUpdateBody` 
     
 </dd>
 </dl>
@@ -6881,7 +6881,7 @@ client.organizations.update_organization_field_value(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Organizations::RequestOptions` 
+**request_options:** `Streak_crm::Organizations::RequestOptions` 
     
 </dd>
 </dl>
@@ -6894,7 +6894,7 @@ client.organizations.update_organization_field_value(
 </details>
 
 ## Snippets
-<details><summary><code>client.snippets.<a href="/lib/StreakCRM/snippets/client.rb">list_pipeline_snippets</a>(pipeline_key:) -> StreakCRM::Types::SnippetListResponseWithPaging</code></summary>
+<details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">list_pipeline_snippets</a>(pipeline_key:) -> Streak_crm::Types::SnippetListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -6960,7 +6960,7 @@ client.snippets.list_pipeline_snippets(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Snippets::RequestOptions` 
+**request_options:** `Streak_crm::Snippets::RequestOptions` 
     
 </dd>
 </dl>
@@ -6972,7 +6972,7 @@ client.snippets.list_pipeline_snippets(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.snippets.<a href="/lib/StreakCRM/snippets/client.rb">list_snippets</a>() -> StreakCRM::Types::SnippetListResponseWithPaging</code></summary>
+<details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">list_snippets</a>() -> Streak_crm::Types::SnippetListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -7038,7 +7038,7 @@ client.snippets.list_snippets
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Snippets::RequestOptions` 
+**request_options:** `Streak_crm::Snippets::RequestOptions` 
     
 </dd>
 </dl>
@@ -7050,7 +7050,7 @@ client.snippets.list_snippets
 </dl>
 </details>
 
-<details><summary><code>client.snippets.<a href="/lib/StreakCRM/snippets/client.rb">create_snippet</a>(request) -> StreakCRM::Types::Snippet</code></summary>
+<details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">create_snippet</a>(request) -> Streak_crm::Types::Snippet</code></summary>
 <dl>
 <dd>
 
@@ -7140,7 +7140,7 @@ client.snippets.create_snippet(snippet_name: "snippetName")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Snippets::RequestOptions` 
+**request_options:** `Streak_crm::Snippets::RequestOptions` 
     
 </dd>
 </dl>
@@ -7152,7 +7152,7 @@ client.snippets.create_snippet(snippet_name: "snippetName")
 </dl>
 </details>
 
-<details><summary><code>client.snippets.<a href="/lib/StreakCRM/snippets/client.rb">get_snippet</a>(snippet_key:) -> StreakCRM::Types::Snippet</code></summary>
+<details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">get_snippet</a>(snippet_key:) -> Streak_crm::Types::Snippet</code></summary>
 <dl>
 <dd>
 
@@ -7202,7 +7202,7 @@ client.snippets.get_snippet(snippet_key: "snippetKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Snippets::RequestOptions` 
+**request_options:** `Streak_crm::Snippets::RequestOptions` 
     
 </dd>
 </dl>
@@ -7214,7 +7214,7 @@ client.snippets.get_snippet(snippet_key: "snippetKey")
 </dl>
 </details>
 
-<details><summary><code>client.snippets.<a href="/lib/StreakCRM/snippets/client.rb">update_snippet</a>(snippet_key:, request) -> StreakCRM::Types::Snippet</code></summary>
+<details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">update_snippet</a>(snippet_key:, request) -> Streak_crm::Types::Snippet</code></summary>
 <dl>
 <dd>
 
@@ -7312,7 +7312,7 @@ client.snippets.update_snippet(snippet_key: "snippetKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Snippets::RequestOptions` 
+**request_options:** `Streak_crm::Snippets::RequestOptions` 
     
 </dd>
 </dl>
@@ -7324,7 +7324,7 @@ client.snippets.update_snippet(snippet_key: "snippetKey")
 </dl>
 </details>
 
-<details><summary><code>client.snippets.<a href="/lib/StreakCRM/snippets/client.rb">delete_snippet</a>(snippet_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">delete_snippet</a>(snippet_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -7374,7 +7374,7 @@ client.snippets.delete_snippet(snippet_key: "snippetKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Snippets::RequestOptions` 
+**request_options:** `Streak_crm::Snippets::RequestOptions` 
     
 </dd>
 </dl>
@@ -7387,7 +7387,7 @@ client.snippets.delete_snippet(snippet_key: "snippetKey")
 </details>
 
 ## Pipeline Stages
-<details><summary><code>client.pipeline_stages.<a href="/lib/StreakCRM/pipeline_stages/client.rb">list_stages</a>(pipeline_key:) -> Internal::Types::Hash[String, StreakCRM::Types::PipelineStage]</code></summary>
+<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">list_stages</a>(pipeline_key:) -> Internal::Types::Hash[String, Streak_crm::Types::PipelineStage]</code></summary>
 <dl>
 <dd>
 
@@ -7437,7 +7437,7 @@ client.pipeline_stages.list_stages(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::PipelineStages::RequestOptions` 
+**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
     
 </dd>
 </dl>
@@ -7449,7 +7449,7 @@ client.pipeline_stages.list_stages(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.pipeline_stages.<a href="/lib/StreakCRM/pipeline_stages/client.rb">create_stage</a>(pipeline_key:, request) -> StreakCRM::Types::PipelineStage</code></summary>
+<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">create_stage</a>(pipeline_key:, request) -> Streak_crm::Types::PipelineStage</code></summary>
 <dl>
 <dd>
 
@@ -7510,7 +7510,7 @@ client.pipeline_stages.create_stage(
 <dl>
 <dd>
 
-**color:** `StreakCRM::Types::PipelineStageColor` — Custom stage colors. Omit or set to null to use the pipeline theme.
+**color:** `Streak_crm::Types::PipelineStageColor` — Custom stage colors. Omit or set to null to use the pipeline theme.
     
 </dd>
 </dl>
@@ -7518,7 +7518,7 @@ client.pipeline_stages.create_stage(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::PipelineStages::RequestOptions` 
+**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
     
 </dd>
 </dl>
@@ -7530,7 +7530,7 @@ client.pipeline_stages.create_stage(
 </dl>
 </details>
 
-<details><summary><code>client.pipeline_stages.<a href="/lib/StreakCRM/pipeline_stages/client.rb">get_stage</a>(pipeline_key:, stage_key:) -> StreakCRM::Types::PipelineStage</code></summary>
+<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">get_stage</a>(pipeline_key:, stage_key:) -> Streak_crm::Types::PipelineStage</code></summary>
 <dl>
 <dd>
 
@@ -7591,7 +7591,7 @@ client.pipeline_stages.get_stage(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::PipelineStages::RequestOptions` 
+**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
     
 </dd>
 </dl>
@@ -7603,7 +7603,7 @@ client.pipeline_stages.get_stage(
 </dl>
 </details>
 
-<details><summary><code>client.pipeline_stages.<a href="/lib/StreakCRM/pipeline_stages/client.rb">update_stage</a>(pipeline_key:, stage_key:, request) -> StreakCRM::Types::PipelineStage</code></summary>
+<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">update_stage</a>(pipeline_key:, stage_key:, request) -> Streak_crm::Types::PipelineStage</code></summary>
 <dl>
 <dd>
 
@@ -7672,7 +7672,7 @@ client.pipeline_stages.update_stage(
 <dl>
 <dd>
 
-**color:** `StreakCRM::Types::PipelineStageColor` — Custom stage colors. Set both foregroundColor and backgroundColor to empty strings to reset to the pipeline theme.
+**color:** `Streak_crm::Types::PipelineStageColor` — Custom stage colors. Set both foregroundColor and backgroundColor to empty strings to reset to the pipeline theme.
     
 </dd>
 </dl>
@@ -7680,7 +7680,7 @@ client.pipeline_stages.update_stage(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::PipelineStages::RequestOptions` 
+**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
     
 </dd>
 </dl>
@@ -7692,7 +7692,7 @@ client.pipeline_stages.update_stage(
 </dl>
 </details>
 
-<details><summary><code>client.pipeline_stages.<a href="/lib/StreakCRM/pipeline_stages/client.rb">delete_stage</a>(pipeline_key:, stage_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">delete_stage</a>(pipeline_key:, stage_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -7753,7 +7753,7 @@ client.pipeline_stages.delete_stage(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::PipelineStages::RequestOptions` 
+**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
     
 </dd>
 </dl>
@@ -7766,7 +7766,7 @@ client.pipeline_stages.delete_stage(
 </details>
 
 ## Webhooks
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">get_web_hooks_for_pipeline</a>(pipeline_key:) -> StreakCRM::Types::WebHookListResponse</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">get_web_hooks_for_pipeline</a>(pipeline_key:) -> Streak_crm::Types::WebHookListResponse</code></summary>
 <dl>
 <dd>
 
@@ -7832,7 +7832,7 @@ client.webhooks.get_web_hooks_for_pipeline(pipeline_key: "pipelineKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -7844,7 +7844,7 @@ client.webhooks.get_web_hooks_for_pipeline(pipeline_key: "pipelineKey")
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">create_web_hook_for_pipeline</a>(pipeline_key:, request) -> StreakCRM::Types::WebHook</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">create_web_hook_for_pipeline</a>(pipeline_key:, request) -> Streak_crm::Types::WebHook</code></summary>
 <dl>
 <dd>
 
@@ -7898,7 +7898,7 @@ client.webhooks.create_web_hook_for_pipeline(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::WebHookCreateBody` 
+**request:** `Streak_crm::Types::WebHookCreateBody` 
     
 </dd>
 </dl>
@@ -7906,7 +7906,7 @@ client.webhooks.create_web_hook_for_pipeline(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -7918,7 +7918,7 @@ client.webhooks.create_web_hook_for_pipeline(
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">get_web_hooks_for_team</a>(team_key:) -> StreakCRM::Types::WebHookListResponse</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">get_web_hooks_for_team</a>(team_key:) -> Streak_crm::Types::WebHookListResponse</code></summary>
 <dl>
 <dd>
 
@@ -7984,7 +7984,7 @@ client.webhooks.get_web_hooks_for_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -7996,7 +7996,7 @@ client.webhooks.get_web_hooks_for_team(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">create_web_hook_for_team</a>(team_key:, request) -> StreakCRM::Types::WebHook</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">create_web_hook_for_team</a>(team_key:, request) -> Streak_crm::Types::WebHook</code></summary>
 <dl>
 <dd>
 
@@ -8050,7 +8050,7 @@ client.webhooks.create_web_hook_for_team(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::WebHookCreateBody` 
+**request:** `Streak_crm::Types::WebHookCreateBody` 
     
 </dd>
 </dl>
@@ -8058,7 +8058,7 @@ client.webhooks.create_web_hook_for_team(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -8070,7 +8070,7 @@ client.webhooks.create_web_hook_for_team(
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">create_web_hook</a>(request) -> StreakCRM::Types::WebHook</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">create_web_hook</a>(request) -> Streak_crm::Types::WebHook</code></summary>
 <dl>
 <dd>
 
@@ -8115,7 +8115,7 @@ client.webhooks.create_web_hook(
 <dl>
 <dd>
 
-**request:** `StreakCRM::Types::WebHookCreateBody` 
+**request:** `Streak_crm::Types::WebHookCreateBody` 
     
 </dd>
 </dl>
@@ -8123,7 +8123,7 @@ client.webhooks.create_web_hook(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -8135,7 +8135,7 @@ client.webhooks.create_web_hook(
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">get_web_hook</a>(web_hook_key:) -> StreakCRM::Types::WebHook</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">get_web_hook</a>(web_hook_key:) -> Streak_crm::Types::WebHook</code></summary>
 <dl>
 <dd>
 
@@ -8185,7 +8185,7 @@ client.webhooks.get_web_hook(web_hook_key: "webHookKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -8197,7 +8197,7 @@ client.webhooks.get_web_hook(web_hook_key: "webHookKey")
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">update_web_hook</a>(web_hook_key:, request) -> StreakCRM::Types::WebHook</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">update_web_hook</a>(web_hook_key:, request) -> Streak_crm::Types::WebHook</code></summary>
 <dl>
 <dd>
 
@@ -8271,7 +8271,7 @@ client.webhooks.update_web_hook(web_hook_key: "webHookKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -8283,7 +8283,7 @@ client.webhooks.update_web_hook(web_hook_key: "webHookKey")
 </dl>
 </details>
 
-<details><summary><code>client.webhooks.<a href="/lib/StreakCRM/webhooks/client.rb">delete_web_hook</a>(web_hook_key:) -> StreakCRM::Types::OperationResponse</code></summary>
+<details><summary><code>client.webhooks.<a href="/lib/streak_crm/webhooks/client.rb">delete_web_hook</a>(web_hook_key:) -> Streak_crm::Types::OperationResponse</code></summary>
 <dl>
 <dd>
 
@@ -8333,7 +8333,7 @@ client.webhooks.delete_web_hook(web_hook_key: "webHookKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Webhooks::RequestOptions` 
+**request_options:** `Streak_crm::Webhooks::RequestOptions` 
     
 </dd>
 </dl>
@@ -8346,7 +8346,7 @@ client.webhooks.delete_web_hook(web_hook_key: "webHookKey")
 </details>
 
 ## Teams
-<details><summary><code>client.teams.<a href="/lib/StreakCRM/teams/client.rb">create_team</a>(request) -> StreakCRM::Types::Team</code></summary>
+<details><summary><code>client.teams.<a href="/lib/streak_crm/teams/client.rb">create_team</a>(request) -> Streak_crm::Types::Team</code></summary>
 <dl>
 <dd>
 
@@ -8399,7 +8399,7 @@ client.teams.create_team(
 <dl>
 <dd>
 
-**members:** `Internal::Types::Array[StreakCRM::Types::TeamMemberCreate]` — Initial team members. The authenticated creator must be included.
+**members:** `Internal::Types::Array[Streak_crm::Types::TeamMemberCreate]` — Initial team members. The authenticated creator must be included.
     
 </dd>
 </dl>
@@ -8407,7 +8407,7 @@ client.teams.create_team(
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Teams::RequestOptions` 
+**request_options:** `Streak_crm::Teams::RequestOptions` 
     
 </dd>
 </dl>
@@ -8419,7 +8419,7 @@ client.teams.create_team(
 </dl>
 </details>
 
-<details><summary><code>client.teams.<a href="/lib/StreakCRM/teams/client.rb">get_team</a>(team_key:) -> StreakCRM::Types::Team</code></summary>
+<details><summary><code>client.teams.<a href="/lib/streak_crm/teams/client.rb">get_team</a>(team_key:) -> Streak_crm::Types::Team</code></summary>
 <dl>
 <dd>
 
@@ -8469,7 +8469,7 @@ client.teams.get_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Teams::RequestOptions` 
+**request_options:** `Streak_crm::Teams::RequestOptions` 
     
 </dd>
 </dl>
@@ -8481,7 +8481,7 @@ client.teams.get_team(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.teams.<a href="/lib/StreakCRM/teams/client.rb">update_team</a>(team_key:, request) -> StreakCRM::Types::Team</code></summary>
+<details><summary><code>client.teams.<a href="/lib/streak_crm/teams/client.rb">update_team</a>(team_key:, request) -> Streak_crm::Types::Team</code></summary>
 <dl>
 <dd>
 
@@ -8571,7 +8571,7 @@ client.teams.update_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**members:** `Internal::Types::Array[StreakCRM::Types::TeamMemberUpdate]` — Complete replacement roster. Omit this property to leave membership unchanged.
+**members:** `Internal::Types::Array[Streak_crm::Types::TeamMemberUpdate]` — Complete replacement roster. Omit this property to leave membership unchanged.
     
 </dd>
 </dl>
@@ -8579,7 +8579,7 @@ client.teams.update_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**contact_org_list_permissions:** `Internal::Types::Hash[String, StreakCRM::Types::TeamBasedPermissionsUpdate]` — Permission updates keyed by system list. Omitted list entries remain unchanged.
+**contact_org_list_permissions:** `Internal::Types::Hash[String, Streak_crm::Types::TeamBasedPermissionsUpdate]` — Permission updates keyed by system list. Omitted list entries remain unchanged.
     
 </dd>
 </dl>
@@ -8587,7 +8587,7 @@ client.teams.update_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**contact_settings:** `StreakCRM::Types::TeamFieldSettingsUpdate` — Complete replacement for the team's custom contact fields. Omit to leave unchanged.
+**contact_settings:** `Streak_crm::Types::TeamFieldSettingsUpdate` — Complete replacement for the team's custom contact fields. Omit to leave unchanged.
     
 </dd>
 </dl>
@@ -8595,7 +8595,7 @@ client.teams.update_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**organization_settings:** `StreakCRM::Types::TeamFieldSettingsUpdate` — Complete replacement for the team's custom organization fields. Omit to leave unchanged.
+**organization_settings:** `Streak_crm::Types::TeamFieldSettingsUpdate` — Complete replacement for the team's custom organization fields. Omit to leave unchanged.
     
 </dd>
 </dl>
@@ -8603,7 +8603,7 @@ client.teams.update_team(team_key: "teamKey")
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Teams::RequestOptions` 
+**request_options:** `Streak_crm::Teams::RequestOptions` 
     
 </dd>
 </dl>
@@ -8615,7 +8615,7 @@ client.teams.update_team(team_key: "teamKey")
 </dl>
 </details>
 
-<details><summary><code>client.teams.<a href="/lib/StreakCRM/teams/client.rb">get_current_user_teams</a>() -> StreakCRM::Types::TeamListResponseWithPaging</code></summary>
+<details><summary><code>client.teams.<a href="/lib/streak_crm/teams/client.rb">get_current_user_teams</a>() -> Streak_crm::Types::TeamListResponseWithPaging</code></summary>
 <dl>
 <dd>
 
@@ -8673,7 +8673,7 @@ client.teams.get_current_user_teams
 <dl>
 <dd>
 
-**request_options:** `StreakCRM::Teams::RequestOptions` 
+**request_options:** `Streak_crm::Teams::RequestOptions` 
     
 </dd>
 </dl>

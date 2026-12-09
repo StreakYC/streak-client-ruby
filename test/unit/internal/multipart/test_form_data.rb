@@ -3,8 +3,8 @@
 require "test_helper"
 require "tempfile"
 
-describe StreakCRM::Internal::Multipart::FormData do
-  FormData = StreakCRM::Internal::Multipart::FormData
+describe Streak_crm::Internal::Multipart::FormData do
+  FormData = Streak_crm::Internal::Multipart::FormData
 
   describe "#add_file" do
     it "reads the file contents and filename from a path string" do

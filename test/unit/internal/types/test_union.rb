@@ -2,27 +2,27 @@
 
 require "test_helper"
 
-describe StreakCRM::Internal::Types::Union do
-  class Rectangle < StreakCRM::Internal::Types::Model
+describe Streak_crm::Internal::Types::Union do
+  class Rectangle < Streak_crm::Internal::Types::Model
     literal :type, "square"
 
     field :area, Float
   end
 
-  class Circle < StreakCRM::Internal::Types::Model
+  class Circle < Streak_crm::Internal::Types::Model
     literal :type, "circle"
 
     field :area, Float
   end
 
-  class Pineapple < StreakCRM::Internal::Types::Model
+  class Pineapple < Streak_crm::Internal::Types::Model
     literal :type, "pineapple"
 
     field :area, Float
   end
 
   module Shape
-    extend StreakCRM::Internal::Types::Union
+    extend Streak_crm::Internal::Types::Union
 
     discriminant :type
 
@@ -31,7 +31,7 @@ describe StreakCRM::Internal::Types::Union do
   end
 
   module StringOrInteger
-    extend StreakCRM::Internal::Types::Union
+    extend Streak_crm::Internal::Types::Union
 
     member String
     member Integer

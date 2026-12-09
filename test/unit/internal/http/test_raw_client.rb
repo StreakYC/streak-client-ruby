@@ -4,9 +4,9 @@ require "test_helper"
 require "socket"
 require "zlib"
 
-describe StreakCRM::Internal::Http::RawClient do
+describe Streak_crm::Internal::Http::RawClient do
   it "preserves false header values without opening a connection" do
-    client = StreakCRM::Internal::Http::RawClient.new(base_url: "https://fixture.invalid")
+    client = Streak_crm::Internal::Http::RawClient.new(base_url: "https://fixture.invalid")
     [false, true, nil, "", "false", 0].each do |value|
       request = client.__send__(
         :build_http_request,
@@ -29,9 +29,9 @@ describe StreakCRM::Internal::Http::RawClient do
   end
 
   it "omits nil query parameters instead of sending a bare key" do
-    client = StreakCRM::Internal::Http::RawClient.new(base_url: "https://fixture.invalid")
+    client = Streak_crm::Internal::Http::RawClient.new(base_url: "https://fixture.invalid")
     build = ->(query) do
-      request = StreakCRM::Internal::JSON::Request.new(base_url: nil, path: "items", method: "GET", query: query)
+      request = Streak_crm::Internal::JSON::Request.new(base_url: nil, path: "items", method: "GET", query: query)
       client.__send__(:build_url, request).to_s
     end
 
@@ -43,7 +43,7 @@ describe StreakCRM::Internal::Http::RawClient do
 
   describe "#should_retry?" do
     let(:client) do
-      StreakCRM::Internal::Http::RawClient.new(base_url: "https://example.com", max_retries: 3)
+      Streak_crm::Internal::Http::RawClient.new(base_url: "https://example.com", max_retries: 3)
     end
 
     it "retries on 408 Request Timeout" do
@@ -110,11 +110,11 @@ describe StreakCRM::Internal::Http::RawClient do
         request_lines
       end
 
-      client = StreakCRM::Internal::Http::RawClient.new(
+      client = Streak_crm::Internal::Http::RawClient.new(
         base_url: "http://127.0.0.1:#{port}",
         max_retries: 0
       )
-      request = StreakCRM::Internal::JSON::Request.new(
+      request = Streak_crm::Internal::JSON::Request.new(
         base_url: "http://127.0.0.1:#{port}",
         path: "/gzip",
         method: "GET",
@@ -130,7 +130,7 @@ describe StreakCRM::Internal::Http::RawClient do
       version_header = request_lines.find { |line| line.downcase.start_with?("x-fern-sdk-version:") }
 
       refute_nil version_header
-      assert_equal StreakCRM::VERSION, version_header.split(":", 2).last.strip
+      assert_equal Streak_crm::VERSION, version_header.split(":", 2).last.strip
 
       assert_equal "200", response.code
       assert_equal body, response.body
@@ -152,13 +152,13 @@ describe StreakCRM::Internal::Http::RawClient do
 
   describe "#resolve_auth_headers" do
     it "returns an empty hash when no auth provider is configured" do
-      client = StreakCRM::Internal::Http::RawClient.new(base_url: "https://example.com")
+      client = Streak_crm::Internal::Http::RawClient.new(base_url: "https://example.com")
 
       assert_equal({}, client.resolve_auth_headers)
     end
 
     it "consults the auth provider on every call so an expired token is refreshed" do
-      client = StreakCRM::Internal::Http::RawClient.new(
+      client = Streak_crm::Internal::Http::RawClient.new(
         base_url: "https://example.com",
         auth_provider: RefreshingAuthProvider.new
       )
@@ -170,7 +170,7 @@ describe StreakCRM::Internal::Http::RawClient do
 
   describe "#build_http_request auth header precedence" do
     let(:client) do
-      StreakCRM::Internal::Http::RawClient.new(
+      Streak_crm::Internal::Http::RawClient.new(
         base_url: "https://example.com",
         headers: { "Authorization" => "Bearer STATIC" }
       )
@@ -206,7 +206,7 @@ describe StreakCRM::Internal::Http::RawClient do
 
   describe "#protected_header_keys" do
     def client_with(overridable_headers)
-      StreakCRM::Internal::Http::RawClient.new(
+      Streak_crm::Internal::Http::RawClient.new(
         base_url: "https://example.com",
         headers: { "X-Api-Version" => "1", "User-Agent" => "sdk/0.0.1" },
         overridable_headers: overridable_headers
@@ -231,7 +231,7 @@ describe StreakCRM::Internal::Http::RawClient do
 
   describe "transport failures" do
     def transport_request(port)
-      StreakCRM::Internal::JSON::Request.new(
+      Streak_crm::Internal::JSON::Request.new(
         base_url: "http://127.0.0.1:#{port}",
         method: "GET",
         path: "/test"
@@ -268,11 +268,11 @@ describe StreakCRM::Internal::Http::RawClient do
       closed = TCPServer.new("127.0.0.1", 0)
       port = closed.addr[1]
       closed.close
-      client = StreakCRM::Internal::Http::RawClient.new(base_url: "http://127.0.0.1:#{port}", max_retries: 2)
+      client = Streak_crm::Internal::Http::RawClient.new(base_url: "http://127.0.0.1:#{port}", max_retries: 2)
 
-      error = assert_raises(StreakCRM::Errors::ConnectionError) { client.send(transport_request(port)) }
+      error = assert_raises(Streak_crm::Errors::ConnectionError) { client.send(transport_request(port)) }
 
-      assert_kind_of StreakCRM::Errors::ApiError, error
+      assert_kind_of Streak_crm::Errors::ApiError, error
       assert_kind_of Errno::ECONNREFUSED, error.cause
     end
 
@@ -282,9 +282,9 @@ describe StreakCRM::Internal::Http::RawClient do
         socket.close
       end
       with_server(handler) do |port, connections|
-        client = StreakCRM::Internal::Http::RawClient.new(base_url: "http://127.0.0.1:#{port}", max_retries: 2)
+        client = Streak_crm::Internal::Http::RawClient.new(base_url: "http://127.0.0.1:#{port}", max_retries: 2)
 
-        error = assert_raises(StreakCRM::Errors::ConnectionError) { client.send(transport_request(port)) }
+        error = assert_raises(Streak_crm::Errors::ConnectionError) { client.send(transport_request(port)) }
 
         assert_kind_of EOFError, error.cause
         assert_equal 1, connections.call
@@ -297,14 +297,14 @@ describe StreakCRM::Internal::Http::RawClient do
         socket.close
       end
       with_server(handler) do |port, _connections|
-        client = StreakCRM::Internal::Http::RawClient.new(base_url: "https://127.0.0.1:#{port}", max_retries: 0)
-        request = StreakCRM::Internal::JSON::Request.new(
+        client = Streak_crm::Internal::Http::RawClient.new(base_url: "https://127.0.0.1:#{port}", max_retries: 0)
+        request = Streak_crm::Internal::JSON::Request.new(
           base_url: "https://127.0.0.1:#{port}",
           method: "GET",
           path: "/test"
         )
 
-        error = assert_raises(StreakCRM::Errors::ConnectionError) { client.send(request) }
+        error = assert_raises(Streak_crm::Errors::ConnectionError) { client.send(request) }
 
         assert_kind_of OpenSSL::SSL::SSLError, error.cause
       end
@@ -317,13 +317,13 @@ describe StreakCRM::Internal::Http::RawClient do
         socket.close
       end
       with_server(handler) do |port, _connections|
-        client = StreakCRM::Internal::Http::RawClient.new(
+        client = Streak_crm::Internal::Http::RawClient.new(
           base_url: "http://127.0.0.1:#{port}",
           max_retries: 0,
           timeout: 0.2
         )
 
-        error = assert_raises(StreakCRM::Errors::TimeoutError) { client.send(transport_request(port)) }
+        error = assert_raises(Streak_crm::Errors::TimeoutError) { client.send(transport_request(port)) }
 
         assert_kind_of Net::ReadTimeout, error.cause
       end

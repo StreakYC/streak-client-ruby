@@ -2,15 +2,15 @@
 
 require "test_helper"
 
-describe StreakCRM::Internal::Types::Model do
+describe Streak_crm::Internal::Types::Model do
   module StringInteger
-    extend StreakCRM::Internal::Types::Union
+    extend Streak_crm::Internal::Types::Union
 
     member String
     member Integer
   end
 
-  class ExampleModel < StreakCRM::Internal::Types::Model
+  class ExampleModel < Streak_crm::Internal::Types::Model
     field :name, String
     field :rating, StringInteger, optional: true
     field :year, Integer, optional: true, nullable: true, api_name: "yearOfRelease"
@@ -24,29 +24,29 @@ describe StreakCRM::Internal::Types::Model do
     field :type, String, default: "example"
   end
 
-  class ExampleWithBooleans < StreakCRM::Internal::Types::Model
-    field :enabled, StreakCRM::Internal::Types::Boolean
-    field :archived, StreakCRM::Internal::Types::Boolean, default: true
+  class ExampleWithBooleans < Streak_crm::Internal::Types::Model
+    field :enabled, Streak_crm::Internal::Types::Boolean
+    field :archived, Streak_crm::Internal::Types::Boolean, default: true
   end
 
-  class ExampleWithFalseDefault < StreakCRM::Internal::Types::Model
-    field :archived, StreakCRM::Internal::Types::Boolean, default: false
+  class ExampleWithFalseDefault < Streak_crm::Internal::Types::Model
+    field :archived, Streak_crm::Internal::Types::Boolean, default: false
   end
 
-  class ExampleChild < StreakCRM::Internal::Types::Model
+  class ExampleChild < Streak_crm::Internal::Types::Model
     field :value, String
   end
 
-  class ExampleParent < StreakCRM::Internal::Types::Model
+  class ExampleParent < Streak_crm::Internal::Types::Model
     field :child, ExampleChild
   end
 
-  class ExampleWithNumericKeyMaps < StreakCRM::Internal::Types::Model
-    field :rates, StreakCRM::Internal::Types::Hash[Float, Integer]
-    field :counts, StreakCRM::Internal::Types::Hash[Integer, String]
+  class ExampleWithNumericKeyMaps < Streak_crm::Internal::Types::Model
+    field :rates, Streak_crm::Internal::Types::Hash[Float, Integer]
+    field :counts, Streak_crm::Internal::Types::Hash[Integer, String]
   end
 
-  class ExampleWithCoercedDefault < StreakCRM::Internal::Types::Model
+  class ExampleWithCoercedDefault < Streak_crm::Internal::Types::Model
     field :count, Integer, default: "3"
   end
 
@@ -210,7 +210,7 @@ describe StreakCRM::Internal::Types::Model do
   end
 
   describe "#inspect" do
-    class SensitiveModel < StreakCRM::Internal::Types::Model
+    class SensitiveModel < Streak_crm::Internal::Types::Model
       field :username, String
       field :password, String
       field :client_secret, String

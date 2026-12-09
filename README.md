@@ -26,9 +26,9 @@ A full reference for this library is available [here](./reference.md).
 Instantiate and use the client with the following:
 
 ```ruby
-require "streakcrm"
+require "streak_crm"
 
-client = StreakCRM::Client.new(token: "<token>")
+client = Streak_crm::Client.new(token: "<token>")
 
 client.boxes.update_box(box_key: "boxKey")
 ```
@@ -38,25 +38,25 @@ client.boxes.update_box(box_key: "boxKey")
 Failed API calls will raise errors that can be rescued from granularly.
 
 ```ruby
-require "StreakCRM"
+require "streak_crm"
 
-client = StreakCRM::Client.new(
+client = Streak_crm::Client.new(
     base_url: "https://example.com"
 )
 
 begin
     result = client.boxes.update_box
-rescue StreakCRM::Errors::TimeoutError
+rescue Streak_crm::Errors::TimeoutError
     puts "API didn't respond before our timeout elapsed"
-rescue StreakCRM::Errors::ConnectionError => e
+rescue Streak_crm::Errors::ConnectionError => e
     puts "Could not reach the API (connection refused, reset, DNS or TLS failure): #{e.message}"
-rescue StreakCRM::Errors::ServiceUnavailableError
+rescue Streak_crm::Errors::ServiceUnavailableError
     puts "API returned status 503, is probably overloaded, try again later"
-rescue StreakCRM::Errors::ServerError
+rescue Streak_crm::Errors::ServerError
     puts "API returned some other 5xx status, this is probably a bug"
-rescue StreakCRM::Errors::ResponseError => e
+rescue Streak_crm::Errors::ResponseError => e
     puts "API returned an unexpected status other than 5xx: #{e.code} #{e.message}"
-rescue StreakCRM::Errors::ApiError => e
+rescue Streak_crm::Errors::ApiError => e
     puts "Some other error occurred when calling the API: #{e.message}"
 end
 ```
@@ -82,9 +82,9 @@ A request is deemed retryable when any of the following HTTP status codes is ret
 Use the `max_retries` option to configure this behavior.
 
 ```ruby
-require "StreakCRM"
+require "streak_crm"
 
-client = StreakCRM::Client.new(
+client = Streak_crm::Client.new(
     base_url: "https://example.com",
     max_retries: 3  # Configure max retries (default is 2)
 )
@@ -95,10 +95,10 @@ client = StreakCRM::Client.new(
 The SDK defaults to a 60 second timeout. Use the `timeout` option to configure this behavior.
 
 ```ruby
-require "StreakCRM"
+require "streak_crm"
 
 # Set the default timeout (in seconds) for every request made by the client.
-client = StreakCRM::Client.new(
+client = Streak_crm::Client.new(
     base_url: "https://example.com",
     timeout: 30
 )
@@ -115,7 +115,7 @@ response = client.boxes.update_box(
 If you would like to send additional headers as part of the request, use the `additional_headers` request option.
 
 ```ruby
-require "StreakCRM"
+require "streak_crm"
 
 response = client.boxes.update_box(
     ...,
@@ -132,7 +132,7 @@ response = client.boxes.update_box(
 If you would like to send additional query parameters as part of the request, use the `additional_query_parameters` request option.
 
 ```ruby
-require "StreakCRM"
+require "streak_crm"
 
 response = client.boxes.update_box(
     ...,
@@ -151,7 +151,7 @@ Properties are merged into the serialized request body using their API (wire-for
 This applies to JSON and form-urlencoded requests; it is not applied to multipart (file upload) requests.
 
 ```ruby
-require "StreakCRM"
+require "streak_crm"
 
 response = client.boxes.update_box(
     ...,

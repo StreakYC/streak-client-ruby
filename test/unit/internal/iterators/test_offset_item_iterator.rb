@@ -50,7 +50,7 @@ class OffsetItemIteratorTest < Minitest::Test
 
     items = (1..config.total_item_count).to_a
 
-    StreakCRM::Internal::OffsetItemIterator.new(
+    Streak_crm::Internal::OffsetItemIterator.new(
       initial_page: config.initial_page,
       item_field: :items,
       has_next_field: config.has_next_field,
@@ -169,7 +169,7 @@ class OffsetItemIteratorTest < Minitest::Test
 
   def test_load_first_page_does_not_request_an_empty_first_page_twice
     times_called = 0
-    iterator = StreakCRM::Internal::OffsetItemIterator.new(initial_page: 1, item_field: :items, has_next_field: nil, step: false) do |_page|
+    iterator = Streak_crm::Internal::OffsetItemIterator.new(initial_page: 1, item_field: :items, has_next_field: nil, step: false) do |_page|
       times_called += 1
       OffsetPageResponse.new(items: [])
     end
@@ -181,7 +181,7 @@ class OffsetItemIteratorTest < Minitest::Test
   end
 
   def test_load_first_page_raises_api_errors_at_the_call
-    iterator = StreakCRM::Internal::OffsetItemIterator.new(initial_page: nil, item_field: :items, has_next_field: nil, step: false) do |_page|
+    iterator = Streak_crm::Internal::OffsetItemIterator.new(initial_page: nil, item_field: :items, has_next_field: nil, step: false) do |_page|
       raise ArgumentError, "first page failed"
     end
 

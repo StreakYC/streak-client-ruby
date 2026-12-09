@@ -2,9 +2,9 @@
 
 require "test_helper"
 
-describe StreakCRM::Internal::JSON::Request do
+describe Streak_crm::Internal::JSON::Request do
   def build_request(body: nil, query: {}, request_options: {}, method: "POST")
-    StreakCRM::Internal::JSON::Request.new(
+    Streak_crm::Internal::JSON::Request.new(
       base_url: "https://example.com",
       path: "/test",
       method: method,
