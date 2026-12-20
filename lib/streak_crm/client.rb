@@ -64,7 +64,7 @@ module Streak_crm
       @raw_client = Streak_crm::Internal::Http::RawClient.new(
         base_url: base_url || Streak_crm::Environment::DEFAULT,
         headers: {
-          "User-Agent" => "streak_crm/0.1.2",
+          "User-Agent" => "streak_crm/0.9.0",
           "X-Fern-Language" => "Ruby",
           Authorization: "Bearer #{token}"
         },
@@ -81,11 +81,6 @@ module Streak_crm
     # @return [Streak_crm::Boxes::Client]
     def boxes
       @boxes ||= Streak_crm::Boxes::Client.new(client: @raw_client)
-    end
-
-    # @return [Streak_crm::Pipelines::Client]
-    def pipelines
-      @pipelines ||= Streak_crm::Pipelines::Client.new(client: @raw_client)
     end
 
     # @return [Streak_crm::Users::Client]
@@ -118,14 +113,14 @@ module Streak_crm
       @organizations ||= Streak_crm::Organizations::Client.new(client: @raw_client)
     end
 
+    # @return [Streak_crm::Pipelines::Client]
+    def pipelines
+      @pipelines ||= Streak_crm::Pipelines::Client.new(client: @raw_client)
+    end
+
     # @return [Streak_crm::Snippets::Client]
     def snippets
       @snippets ||= Streak_crm::Snippets::Client.new(client: @raw_client)
-    end
-
-    # @return [Streak_crm::PipelineStages::Client]
-    def pipeline_stages
-      @pipeline_stages ||= Streak_crm::PipelineStages::Client.new(client: @raw_client)
     end
 
     # @return [Streak_crm::Webhooks::Client]

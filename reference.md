@@ -1782,884 +1782,6 @@ client.boxes.batch_update_boxes(
 </dl>
 </details>
 
-## Pipelines
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">list_fields</a>(pipeline_key:) -> Internal::Types::Array[Streak_crm::Types::PipelineField]</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Returns the fields in a pipeline in their stored order.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.list_fields(pipeline_key: "pipelineKey")
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">get_field</a>(pipeline_key:, field_key:) -> Streak_crm::Types::PipelineField</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Returns a field by its key within a pipeline.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.get_field(
-  pipeline_key: "pipelineKey",
-  field_key: "fieldKey"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**field_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">update_field</a>(pipeline_key:, field_key:, request) -> Streak_crm::Types::PipelineField</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Updates a field's name, default value, options, or AI settings.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.update_field(
-  pipeline_key: "pipelineKey",
-  field_key: "fieldKey"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**field_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**add_only:** `Internal::Types::Boolean` — Append dropdown or tag options while retaining existing options. Defaults to false.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**name:** `String` — New field name.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**default_value:** `String` — New default value or formula.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**dropdown_settings:** `Streak_crm::Types::PipelineFieldDropdownSettingsUpdate` — Dropdown options to apply.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**tag_settings:** `Streak_crm::Types::PipelineFieldTagSettingsUpdate` — Tag options to apply.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**ai_settings:** `Streak_crm::Types::PipelineFieldAiSettingsUpdate` — AI settings to update.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">delete_field</a>(pipeline_key:, field_key:) -> Streak_crm::Types::OperationResponse</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Deletes a custom field and clears the value from all the pipeline's boxes.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.delete_field(
-  pipeline_key: "pipelineKey",
-  field_key: "fieldKey"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**field_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">list_pipelines</a>() -> Streak_crm::Types::PipelineListResponseWithPaging</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Lists pipelines accessible to the current user.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.list_pipelines
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**sort_by:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**limit:** `Integer` — Number of items to return.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**page:** `Integer` — Zero-based page number
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">create_pipeline</a>(request) -> Streak_crm::Types::Pipeline</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Creates a basic pipeline.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.create_pipeline(
-  name: "name",
-  team_key: "teamKey",
-  stages: ["stages"]
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**name:** `String` — Pipeline name.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**team_key:** `String` — Key for the team that will own the pipeline.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**stages:** `Internal::Types::Array[String]` — Stage names in display order.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**icon:** `String` — Pipeline icon name.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**description:** `String` — Pipeline description.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**template_type:** `String` — Template identifier associated with the pipeline.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**fields:** `Internal::Types::Array[Streak_crm::Types::PipelineFieldCreate]` — Fields to create in the pipeline.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**default_permission_set_name:** `String` — Default permission set for users without an explicit assignment.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**sharing_restricted_to_team:** `Internal::Types::Boolean` — Whether sharing is restricted to members of the owning team.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">get_pipeline</a>(pipeline_key:) -> Streak_crm::Types::Pipeline</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Returns a pipeline by key.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.get_pipeline(pipeline_key: "pipelineKey")
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">update_pipeline</a>(pipeline_key:, request) -> Streak_crm::Types::Pipeline</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Updates the supplied Pipeline fields. Omitted fields remain unchanged.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.update_pipeline(pipeline_key: "pipelineKey")
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**team_key:** `String` — New team key. Omit to keep the current team.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**icon:** `String` — New icon. Omit to keep the current icon.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**name:** `String` — New name. Omit to keep the current name.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**description:** `String` — New description. Omit to keep the current description.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**sharing_restricted_to_team:** `Internal::Types::Boolean` — New team sharing restriction. Omit to keep the current value.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**stage_order:** `Internal::Types::Array[String]` — Complete stage order. Omit to keep the current order; an empty list is invalid.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**stage_color_theme:** `String` — New stage color theme. Omit to keep the current theme.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**custom_permission_sets:** `Internal::Types::Hash[String, Streak_crm::Types::PipelinePermissionSetInput]` — Replacement custom permission sets. Omit to keep existing sets.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**default_permission_set_name:** `String` — New default permission set. Omit to keep the current value.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**acl_entries:** `Internal::Types::Array[Streak_crm::Types::PipelineSharingEntryInput]` — Replacement sharing entries. Omit to keep existing sharing; an empty list is invalid.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">delete_pipeline</a>(pipeline_key:) -> Streak_crm::Types::OperationResponse</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Deletes an empty pipeline.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.delete_pipeline(pipeline_key: "pipelineKey")
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">create_field</a>(pipeline_key:, request) -> Streak_crm::Types::PipelineField</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Creates a custom field in a pipeline.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipelines.create_field(
-  pipeline_key: "pipelineKey",
-  name: "name",
-  type: "TEXT_INPUT"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request:** `Streak_crm::Types::PipelineFieldCreate` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::Pipelines::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
 ## Users
 <details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">get_current_user</a>() -> Streak_crm::Types::User</code></summary>
 <dl>
@@ -6893,6 +6015,481 @@ client.organizations.update_organization_field_value(
 </dl>
 </details>
 
+## Pipelines
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">list_pipelines</a>() -> Streak_crm::Types::PipelineListResponseWithPaging</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Lists pipelines accessible to the current user.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.list_pipelines
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**sort_by:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**limit:** `Integer` — Number of items to return.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**page:** `Integer` — Zero-based page number
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">create_pipeline</a>(request) -> Streak_crm::Types::Pipeline</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Creates a basic pipeline.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.create_pipeline(
+  name: "name",
+  team_key: "teamKey",
+  stages: ["stages"]
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**name:** `String` — Pipeline name.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**team_key:** `String` — Key for the team that will own the pipeline.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**stages:** `Internal::Types::Array[String]` — Stage names in display order.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**icon:** `String` — Pipeline icon name.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**description:** `String` — Pipeline description.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**template_type:** `String` — Template identifier associated with the pipeline.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**fields:** `Internal::Types::Array[Streak_crm::Types::PipelineFieldCreate]` — Fields to create in the pipeline.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**default_permission_set_name:** `String` — Default permission set for users without an explicit assignment.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**sharing_restricted_to_team:** `Internal::Types::Boolean` — Whether sharing is restricted to members of the owning team.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">get_pipeline</a>(pipeline_key:) -> Streak_crm::Types::Pipeline</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns a pipeline by key.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.get_pipeline(pipeline_key: "pipelineKey")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">update_pipeline</a>(pipeline_key:, request) -> Streak_crm::Types::Pipeline</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Updates the supplied Pipeline fields. Omitted fields remain unchanged.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.update_pipeline(pipeline_key: "pipelineKey")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**team_key:** `String` — New team key. Omit to keep the current team.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**icon:** `String` — New icon. Omit to keep the current icon.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**name:** `String` — New name. Omit to keep the current name.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**description:** `String` — New description. Omit to keep the current description.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**sharing_restricted_to_team:** `Internal::Types::Boolean` — New team sharing restriction. Omit to keep the current value.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**stage_order:** `Internal::Types::Array[String]` — Complete stage order. Omit to keep the current order; an empty list is invalid.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**stage_color_theme:** `String` — New stage color theme. Omit to keep the current theme.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**custom_permission_sets:** `Internal::Types::Hash[String, Streak_crm::Types::PipelinePermissionSetInput]` — Replacement custom permission sets. Omit to keep existing sets.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**default_permission_set_name:** `String` — New default permission set. Omit to keep the current value.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**acl_entries:** `Internal::Types::Array[Streak_crm::Types::PipelineSharingEntryInput]` — Replacement sharing entries. Omit to keep existing sharing; an empty list is invalid.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.<a href="/lib/streak_crm/pipelines/client.rb">delete_pipeline</a>(pipeline_key:) -> Streak_crm::Types::OperationResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Deletes an empty pipeline.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.delete_pipeline(pipeline_key: "pipelineKey")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
 ## Snippets
 <details><summary><code>client.snippets.<a href="/lib/streak_crm/snippets/client.rb">list_pipeline_snippets</a>(pipeline_key:) -> Streak_crm::Types::SnippetListResponseWithPaging</code></summary>
 <dl>
@@ -7391,385 +6988,6 @@ client.snippets.delete_snippet(snippet_key: "snippetKey")
 <dd>
 
 **request_options:** `Streak_crm::Snippets::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-## Pipeline Stages
-<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">list_stages</a>(pipeline_key:) -> Internal::Types::Hash[String, Streak_crm::Types::PipelineStage]</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Returns the pipeline's stages keyed by stage key.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipeline_stages.list_stages(pipeline_key: "pipelineKey")
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">create_stage</a>(pipeline_key:, request) -> Streak_crm::Types::PipelineStage</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Creates a stage at the end of the pipeline's stage order.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipeline_stages.create_stage(
-  pipeline_key: "pipelineKey",
-  name: "name"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**name:** `String` — Nonempty name of the new stage.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**color:** `Streak_crm::Types::PipelineStageColor` — Custom stage colors. Omit or set to null to use the pipeline theme.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">get_stage</a>(pipeline_key:, stage_key:) -> Streak_crm::Types::PipelineStage</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Returns a stage in a pipeline.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipeline_stages.get_stage(
-  pipeline_key: "pipelineKey",
-  stage_key: "stageKey"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**stage_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">update_stage</a>(pipeline_key:, stage_key:, request) -> Streak_crm::Types::PipelineStage</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Updates the supplied stage name or colors.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipeline_stages.update_stage(
-  pipeline_key: "pipelineKey",
-  stage_key: "stageKey"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**stage_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**name:** `String` — Nonempty new stage name.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**color:** `Streak_crm::Types::PipelineStageColor` — Custom stage colors. Set both foregroundColor and backgroundColor to empty strings to reset to the pipeline theme.
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
-    
-</dd>
-</dl>
-</dd>
-</dl>
-
-
-</dd>
-</dl>
-</details>
-
-<details><summary><code>client.pipeline_stages.<a href="/lib/streak_crm/pipeline_stages/client.rb">delete_stage</a>(pipeline_key:, stage_key:) -> Streak_crm::Types::OperationResponse</code></summary>
-<dl>
-<dd>
-
-#### 📝 Description
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-Deletes an empty stage. The final stage in a pipeline cannot be deleted.
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### 🔌 Usage
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-```ruby
-client.pipeline_stages.delete_stage(
-  pipeline_key: "pipelineKey",
-  stage_key: "stageKey"
-)
-```
-</dd>
-</dl>
-</dd>
-</dl>
-
-#### ⚙️ Parameters
-
-<dl>
-<dd>
-
-<dl>
-<dd>
-
-**pipeline_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**stage_key:** `String` 
-    
-</dd>
-</dl>
-
-<dl>
-<dd>
-
-**request_options:** `Streak_crm::PipelineStages::RequestOptions` 
     
 </dd>
 </dl>
@@ -8706,6 +7924,789 @@ client.teams.get_current_user_teams
 <dd>
 
 **request_options:** `Streak_crm::Teams::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+## Pipelines Fields
+<details><summary><code>client.pipelines.fields.<a href="/lib/streak_crm/pipelines/fields/client.rb">list</a>(pipeline_key:) -> Internal::Types::Array[Streak_crm::Types::PipelineField]</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns the fields in a pipeline in their stored order.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.fields.list(pipeline_key: "pipelineKey")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Fields::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.fields.<a href="/lib/streak_crm/pipelines/fields/client.rb">get</a>(pipeline_key:, field_key:) -> Streak_crm::Types::PipelineField</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns a field by its key within a pipeline.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.fields.get(
+  pipeline_key: "pipelineKey",
+  field_key: "fieldKey"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**field_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Fields::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.fields.<a href="/lib/streak_crm/pipelines/fields/client.rb">update</a>(pipeline_key:, field_key:, request) -> Streak_crm::Types::PipelineField</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Updates a field's name, default value, options, or AI settings.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.fields.update(
+  pipeline_key: "pipelineKey",
+  field_key: "fieldKey"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**field_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**add_only:** `Internal::Types::Boolean` — Append dropdown or tag options while retaining existing options. Defaults to false.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**name:** `String` — New field name.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**default_value:** `String` — New default value or formula.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**dropdown_settings:** `Streak_crm::Types::PipelineFieldDropdownSettingsUpdate` — Dropdown options to apply.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**tag_settings:** `Streak_crm::Types::PipelineFieldTagSettingsUpdate` — Tag options to apply.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**ai_settings:** `Streak_crm::Types::PipelineFieldAiSettingsUpdate` — AI settings to update.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Fields::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.fields.<a href="/lib/streak_crm/pipelines/fields/client.rb">delete</a>(pipeline_key:, field_key:) -> Streak_crm::Types::OperationResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Deletes a custom field and clears the value from all the pipeline's boxes.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.fields.delete(
+  pipeline_key: "pipelineKey",
+  field_key: "fieldKey"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**field_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Fields::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.fields.<a href="/lib/streak_crm/pipelines/fields/client.rb">create</a>(pipeline_key:, request) -> Streak_crm::Types::PipelineField</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Creates a custom field in a pipeline.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.fields.create(
+  pipeline_key: "pipelineKey",
+  name: "name",
+  type: "TEXT_INPUT"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request:** `Streak_crm::Types::PipelineFieldCreate` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Fields::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+## Pipelines Stages
+<details><summary><code>client.pipelines.stages.<a href="/lib/streak_crm/pipelines/stages/client.rb">list</a>(pipeline_key:) -> Internal::Types::Hash[String, Streak_crm::Types::PipelineStage]</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns the pipeline's stages keyed by stage key.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.stages.list(pipeline_key: "pipelineKey")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Stages::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.stages.<a href="/lib/streak_crm/pipelines/stages/client.rb">create</a>(pipeline_key:, request) -> Streak_crm::Types::PipelineStage</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Creates a stage at the end of the pipeline's stage order.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.stages.create(
+  pipeline_key: "pipelineKey",
+  name: "name"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**name:** `String` — Nonempty name of the new stage.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**color:** `Streak_crm::Types::PipelineStageColor` — Custom stage colors. Omit or set to null to use the pipeline theme.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Stages::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.stages.<a href="/lib/streak_crm/pipelines/stages/client.rb">get</a>(pipeline_key:, stage_key:) -> Streak_crm::Types::PipelineStage</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns a stage in a pipeline.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.stages.get(
+  pipeline_key: "pipelineKey",
+  stage_key: "stageKey"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**stage_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Stages::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.stages.<a href="/lib/streak_crm/pipelines/stages/client.rb">update</a>(pipeline_key:, stage_key:, request) -> Streak_crm::Types::PipelineStage</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Updates the supplied stage name or colors.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.stages.update(
+  pipeline_key: "pipelineKey",
+  stage_key: "stageKey"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**stage_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**name:** `String` — Nonempty new stage name.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**color:** `Streak_crm::Types::PipelineStageColor` — Custom stage colors. Set both foregroundColor and backgroundColor to empty strings to reset to the pipeline theme.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Stages::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.pipelines.stages.<a href="/lib/streak_crm/pipelines/stages/client.rb">delete</a>(pipeline_key:, stage_key:) -> Streak_crm::Types::OperationResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Deletes an empty stage. The final stage in a pipeline cannot be deleted.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.pipelines.stages.delete(
+  pipeline_key: "pipelineKey",
+  stage_key: "stageKey"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**pipeline_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**stage_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Pipelines::Stages::RequestOptions` 
     
 </dd>
 </dl>
