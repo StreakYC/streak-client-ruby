@@ -16,6 +16,8 @@ module Streak_crm
 
       field :subject, -> { String }, optional: true, nullable: true
 
+      field :template, -> { Streak_crm::Types::SnippetTemplate }, optional: true, nullable: true
+
       field :snippet_key_shortcut, -> { String }, optional: true, nullable: true, api_name: "snippetKeyShortcut"
 
       field :user_key, -> { String }, optional: true, nullable: true, api_name: "userKey"

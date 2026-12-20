@@ -10,6 +10,10 @@ module Streak_crm
 
         field :sharing_restricted_to_team, -> { Internal::Types::Boolean }, optional: true, nullable: true, api_name: "sharingRestrictedToTeam"
 
+        field :api_key_creation_restricted_to_owners, -> { Internal::Types::Boolean }, optional: true, nullable: true, api_name: "apiKeyCreationRestrictedToOwners"
+
+        field :mcp_access_restricted_to_owners, -> { Internal::Types::Boolean }, optional: true, nullable: true, api_name: "mcpAccessRestrictedToOwners"
+
         field :automatically_approve_join_requests, -> { Internal::Types::Boolean }, optional: true, nullable: true, api_name: "automaticallyApproveJoinRequests"
 
         field :automatically_send_invoice_emails, -> { Internal::Types::Boolean }, optional: true, nullable: true, api_name: "automaticallySendInvoiceEmails"

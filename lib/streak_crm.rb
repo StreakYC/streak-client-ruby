@@ -286,6 +286,7 @@ module Streak_crm
     autoload :SearchOrganizationResult, ::File.join(__dir__, "streak_crm/types/search_organization_result")
     autoload :SearchResults, ::File.join(__dir__, "streak_crm/types/search_results")
     autoload :SearchResponse, ::File.join(__dir__, "streak_crm/types/search_response")
+    autoload :SnippetTemplate, ::File.join(__dir__, "streak_crm/types/snippet_template")
     autoload :Snippet, ::File.join(__dir__, "streak_crm/types/snippet")
     autoload :TaskStatus, ::File.join(__dir__, "streak_crm/types/task_status")
     autoload :TaskAction, ::File.join(__dir__, "streak_crm/types/task_action")
