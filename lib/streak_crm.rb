@@ -66,7 +66,12 @@ require_relative "streak_crm/users/client"
 require_relative "streak_crm/users/types/get_user_request"
 require_relative "streak_crm/users/types/user_update_body"
 require_relative "streak_crm/users/types/get_users_on_team_request"
+require_relative "streak_crm/users/types/agent_user_create_body"
 require_relative "streak_crm/users/types/user_settings_v2body"
+require_relative "streak_crm/agents/client"
+require_relative "streak_crm/agents/types/get_agent_sessions_request"
+require_relative "streak_crm/agents/types/get_session_request"
+require_relative "streak_crm/agents/types/get_team_agent_stats_request"
 require_relative "streak_crm/comments/client"
 require_relative "streak_crm/comments/types/get_comments_request"
 require_relative "streak_crm/comments/types/comment_create_body"
@@ -163,8 +168,11 @@ module Streak_crm
     autoload :AutoboxType, ::File.join(__dir__, "streak_crm/types/autobox_type")
     autoload :Action, ::File.join(__dir__, "streak_crm/types/action")
     autoload :ActivitySourceType, ::File.join(__dir__, "streak_crm/types/activity_source_type")
-    autoload :AgentRunOutput, ::File.join(__dir__, "streak_crm/types/agent_run_output")
-    autoload :AgentRunBrief, ::File.join(__dir__, "streak_crm/types/agent_run_brief")
+    autoload :AgentAssignmentMode, ::File.join(__dir__, "streak_crm/types/agent_assignment_mode")
+    autoload :AgentDailySessionCount, ::File.join(__dir__, "streak_crm/types/agent_daily_session_count")
+    autoload :AgentInvocation, ::File.join(__dir__, "streak_crm/types/agent_invocation")
+    autoload :AgentInvocationDetail, ::File.join(__dir__, "streak_crm/types/agent_invocation_detail")
+    autoload :AgentSession, ::File.join(__dir__, "streak_crm/types/agent_session")
     autoload :CalendarEventAttachment, ::File.join(__dir__, "streak_crm/types/calendar_event_attachment")
     autoload :CalendarEventAttendee, ::File.join(__dir__, "streak_crm/types/calendar_event_attendee")
     autoload :CalendarEventConferenceEntryPoint, ::File.join(__dir__, "streak_crm/types/calendar_event_conference_entry_point")
@@ -203,6 +211,29 @@ module Streak_crm
     autoload :CalendarEventTimelineEntry, ::File.join(__dir__, "streak_crm/types/calendar_event_timeline_entry")
     autoload :BoxTimelineEntry, ::File.join(__dir__, "streak_crm/types/box_timeline_entry")
     autoload :AgentRunTimelineEntry, ::File.join(__dir__, "streak_crm/types/agent_run_timeline_entry")
+    autoload :AgentSessionTranscriptMessage, ::File.join(__dir__, "streak_crm/types/agent_session_transcript_message")
+    autoload :AgentSessionTranscriptReasoning, ::File.join(__dir__, "streak_crm/types/agent_session_transcript_reasoning")
+    autoload :ToolCallStatus, ::File.join(__dir__, "streak_crm/types/tool_call_status")
+    autoload :AgentSessionTranscriptToolCall, ::File.join(__dir__, "streak_crm/types/agent_session_transcript_tool_call")
+    autoload :AgentSessionTranscriptEntry, ::File.join(__dir__, "streak_crm/types/agent_session_transcript_entry")
+    autoload :AgentSessionDetail, ::File.join(__dir__, "streak_crm/types/agent_session_detail")
+    autoload :AgentSessionList, ::File.join(__dir__, "streak_crm/types/agent_session_list")
+    autoload :AgentStatus, ::File.join(__dir__, "streak_crm/types/agent_status")
+    autoload :AgentStats, ::File.join(__dir__, "streak_crm/types/agent_stats")
+    autoload :AgentStatsResponse, ::File.join(__dir__, "streak_crm/types/agent_stats_response")
+    autoload :AgentTriggerBoxScope, ::File.join(__dir__, "streak_crm/types/agent_trigger_box_scope")
+    autoload :AgentTriggerInboxScope, ::File.join(__dir__, "streak_crm/types/agent_trigger_inbox_scope")
+    autoload :AgentTriggerMessageScope, ::File.join(__dir__, "streak_crm/types/agent_trigger_message_scope")
+    autoload :BoxAssignmentChangedAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/box_assignment_changed_agent_trigger_body")
+    autoload :BoxCreatedAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/box_created_agent_trigger_body")
+    autoload :BoxStageChangedAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/box_stage_changed_agent_trigger_body")
+    autoload :BoxUpdatedAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/box_updated_agent_trigger_body")
+    autoload :IncomingMessageAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/incoming_message_agent_trigger_body")
+    autoload :MentionedInCommentAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/mentioned_in_comment_agent_trigger_body")
+    autoload :ScheduleAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/schedule_agent_trigger_body")
+    autoload :WebhookAgentTriggerBody, ::File.join(__dir__, "streak_crm/types/webhook_agent_trigger_body")
+    autoload :AgentTriggerBody, ::File.join(__dir__, "streak_crm/types/agent_trigger_body")
+    autoload :AgentTriggerKind, ::File.join(__dir__, "streak_crm/types/agent_trigger_kind")
     autoload :AssigneeInput, ::File.join(__dir__, "streak_crm/types/assignee_input")
     autoload :AutofillSource, ::File.join(__dir__, "streak_crm/types/autofill_source")
     autoload :AutofillStatusType, ::File.join(__dir__, "streak_crm/types/autofill_status_type")
@@ -335,6 +366,12 @@ module Streak_crm
       autoload :BoxFieldUpdateBodyValue, ::File.join(__dir__, "streak_crm/boxes/types/box_field_update_body_value")
       autoload :GetTimelineRequestDirection, ::File.join(__dir__, "streak_crm/boxes/types/get_timeline_request_direction")
       autoload :ListBoxesRequestSortBy, ::File.join(__dir__, "streak_crm/boxes/types/list_boxes_request_sort_by")
+    end
+  end
+
+  module Agents
+    module Types
+      autoload :GetAgentSessionsRequestDirection, ::File.join(__dir__, "streak_crm/agents/types/get_agent_sessions_request_direction")
     end
   end
 end

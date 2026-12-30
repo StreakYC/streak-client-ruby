@@ -5,8 +5,9 @@
   "generatorConfig": {
     "moduleName": "streak_crm"
   },
-  "originGitCommit": "7d807a2a5273fc2c2274512e9771f6a995dece00",
+  "originGitCommit": "64a4aaf1ea50aa840667d11c2e3ce9f88c0d2b74",
   "originGitCommitIsDirty": false,
   "invokedBy": "manual",
-  "sdkVersion": "0.9.1"
+  "requestedVersion": "0.10.0",
+  "sdkVersion": "0.10.0"
 }

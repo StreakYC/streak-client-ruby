@@ -441,7 +441,7 @@ client.boxes.update_box(box_key: "boxKey")
 <dl>
 <dd>
 
-**assigned_to_sharing_entries:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users assigned to the box. An empty list removes all assignments.
+**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Replaces the list of users in the box's Assigned To column. Identify each user by userKey or email. Send [] to clear all assignees. Omit to assign the creator on create or keep the current assignees on update.
     
 </dd>
 </dl>
@@ -1493,7 +1493,7 @@ client.boxes.create_box(
 <dl>
 <dd>
 
-**assigned_to_sharing_entries:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users assigned to the box. An empty list removes all assignments.
+**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Replaces the list of users in the box's Assigned To column. Identify each user by userKey or email. Send [] to clear all assignees. Omit to assign the creator on create or keep the current assignees on update.
     
 </dd>
 </dl>
@@ -2079,6 +2079,120 @@ client.users.get_users_on_team(team_key: "teamKey")
 </dl>
 </details>
 
+<details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">create_agent_user</a>(team_key:, request) -> Streak_crm::Types::User</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Creates an agent on the team with the supplied playbook and returns its user record.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.users.create_agent_user(
+  team_key: "teamKey",
+  name: "name",
+  playbook: "playbook"
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**team_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**name:** `String` — Display name to assign to the new agent user.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**playbook:** `String` — Markdown playbook that controls the new agent user's behavior.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**assignment_mode:** `String` — MANUAL: Streak never assigns the agent. AUTOMATIC: Streak assigns the agent to every new box created in a pipeline the agent has access to. Boxes created by CSV or bulk import are excluded. Defaults to MANUAL when omitted.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**status:** `String` — Current status of the agent. Only ACTIVE agents run and may be auto-assigned to new boxes. Defaults to ACTIVE when omitted.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**avatar_icon:** `Streak_crm::Types::ColoredIconBody` — Avatar icon for the new agent user.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**triggers:** `Internal::Types::Array[Streak_crm::Types::AgentTriggerBody]` — What makes the agent run. When several triggers match one event, the agent runs once. Defaults to BOX_UPDATED and MENTIONED_IN_COMMENT when omitted, and must include both otherwise.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Users::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
 <details><summary><code>client.users.<a href="/lib/streak_crm/users/client.rb">get_user_settings</a>() -> Streak_crm::Types::UserSettings</code></summary>
 <dl>
 <dd>
@@ -2352,6 +2466,236 @@ client.users.update_user_settings
 <dd>
 
 **request_options:** `Streak_crm::Users::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+## Agents
+<details><summary><code>client.agents.<a href="/lib/streak_crm/agents/client.rb">get_agent_sessions</a>(agent_user_key:) -> Streak_crm::Types::AgentSessionList</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Lists the agent's sessions a page at a time. Pass the returned nextCursor or previousCursor as cursor to get the next or previous page with the same direction and trigger kinds. A cursor can't be combined with start, direction, or triggerKinds.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.agents.get_agent_sessions(
+  agent_user_key: "agentUserKey",
+  start: 1646870400000
+)
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**agent_user_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**direction:** `Streak_crm::Agents::Types::GetAgentSessionsRequestDirection` — older lists newest first. newer lists oldest first.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**start:** `Integer` — Where the first page starts, in epoch milliseconds: sessions that started before it when paging older, at or after it when paging newer. Without it, paging older starts at the newest session and paging newer at the oldest.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**trigger_kinds:** `String` — Lists sessions with at least one invocation matching any of the supplied trigger kinds. Pass a comma-separated list such as SCHEDULE,WEBHOOK or a JSON array such as ["SCHEDULE","WEBHOOK"].
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**cursor:** `String` — Cursor returned by the previous response. Omit or leave empty to start from the beginning.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**limit:** `Integer` — Maximum number of results to return. Defaults to 100. Values above 500 are capped.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Agents::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.agents.<a href="/lib/streak_crm/agents/client.rb">get_session</a>(session_id:) -> Streak_crm::Types::AgentSessionDetail</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns the session summary, changes, invocation inputs and transcript. Requires read access to the agent and every box referenced by its invocations.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.agents.get_session(session_id: "sessionId")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**session_id:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Agents::RequestOptions` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.agents.<a href="/lib/streak_crm/agents/client.rb">get_team_agent_stats</a>(team_key:) -> Streak_crm::Types::AgentStatsResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns each agent's assigned box count, session counts for the past seven days and latest session start across all time.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```ruby
+client.agents.get_team_agent_stats(team_key: "teamKey")
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**team_key:** `String` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `Streak_crm::Agents::RequestOptions` 
     
 </dd>
 </dl>
@@ -3454,7 +3798,7 @@ client.tasks.create_task(
 <dl>
 <dd>
 
-**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users to assign to this task. Omit to assign the task to the creator.
+**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Users to assign to this task, each identified by userKey or email. Omit to assign the creator. Send [] to create an unassigned task.
     
 </dd>
 </dl>
@@ -3744,7 +4088,7 @@ client.tasks.update_task(task_key: "taskKey")
 <dl>
 <dd>
 
-**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Replacement users assigned to this task. Omit this field to keep existing assignees unchanged.
+**assigned_to:** `Internal::Types::Array[Streak_crm::Types::AssigneeInput]` — Replaces all task assignees. Identify each user by userKey or email. Send [] to remove all assignees. Omit to keep current assignees.
     
 </dd>
 </dl>

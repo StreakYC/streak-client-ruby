@@ -162,6 +162,52 @@ module Streak_crm
         end
       end
 
+      # Creates an agent on the team with the supplied playbook and returns its user record.
+      #
+      # @param request_options [Hash]
+      # @param params [Streak_crm::Users::Types::AgentUserCreateBody]
+      # @option request_options [String] :base_url
+      # @option request_options [Hash{String => Object}] :additional_headers
+      # @option request_options [Hash{String => Object}] :additional_query_parameters
+      # @option request_options [Hash{String => Object}] :additional_body_parameters
+      # @option request_options [Integer] :timeout_in_seconds
+      # @option params [String] :team_key
+      #
+      # @example
+      #   client.users.create_agent_user(
+      #     team_key: "teamKey",
+      #     name: "name",
+      #     playbook: "playbook"
+      #   )
+      #
+      # @return [Streak_crm::Types::User]
+      def create_agent_user(request_options: {}, **params)
+        params = Streak_crm::Internal::Types::Utils.normalize_keys(params)
+        request_data = Streak_crm::Users::Types::AgentUserCreateBody.new(params).to_h
+        non_body_param_names = %w[teamKey]
+        body = request_data.except(*non_body_param_names)
+
+        request = Streak_crm::Internal::JSON::Request.new(
+          base_url: request_options[:base_url],
+          method: "POST",
+          path: "v2/teams/#{URI.encode_uri_component(params[:team_key].to_s)}/users",
+          body: body,
+          request_options: request_options
+        )
+        begin
+          response = @client.send(request)
+        rescue Net::HTTPRequestTimeout
+          raise Streak_crm::Errors::TimeoutError
+        end
+        code = response.code.to_i
+        if code.between?(200, 299)
+          (response.body.to_s.empty? ? nil : Streak_crm::Types::User.load(response.body))
+        else
+          error_class = Streak_crm::Errors::ResponseError.subclass_for_code(code)
+          raise error_class.new(response.body, code: code, headers: response.to_hash)
+        end
+      end
+
       # Returns the authenticated user's settings.
       #
       # @param request_options [Hash]

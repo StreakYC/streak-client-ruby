@@ -12,7 +12,7 @@ module Streak_crm
 
       field :fields, -> { Internal::Types::Hash[String, Streak_crm::Types::BoxFieldInput] }, optional: true, nullable: true
 
-      field :assigned_to_sharing_entries, -> { Internal::Types::Array[Streak_crm::Types::AssigneeInput] }, optional: true, nullable: true, api_name: "assignedToSharingEntries"
+      field :assigned_to, -> { Internal::Types::Array[Streak_crm::Types::AssigneeInput] }, optional: true, nullable: true, api_name: "assignedTo"
 
       field :linked_box_keys, -> { Internal::Types::Array[String] }, optional: true, nullable: true, api_name: "linkedBoxKeys"
 

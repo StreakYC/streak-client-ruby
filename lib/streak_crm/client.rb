@@ -64,7 +64,7 @@ module Streak_crm
       @raw_client = Streak_crm::Internal::Http::RawClient.new(
         base_url: base_url || Streak_crm::Environment::DEFAULT,
         headers: {
-          "User-Agent" => "streak_crm/0.9.1",
+          "User-Agent" => "streak_crm/0.10.0",
           "X-Fern-Language" => "Ruby",
           Authorization: "Bearer #{token}"
         },
@@ -86,6 +86,11 @@ module Streak_crm
     # @return [Streak_crm::Users::Client]
     def users
       @users ||= Streak_crm::Users::Client.new(client: @raw_client)
+    end
+
+    # @return [Streak_crm::Agents::Client]
+    def agents
+      @agents ||= Streak_crm::Agents::Client.new(client: @raw_client)
     end
 
     # @return [Streak_crm::Comments::Client]

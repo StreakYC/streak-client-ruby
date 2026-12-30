@@ -54,7 +54,7 @@ module Streak_crm
 
       field :summary_snippet, -> { String }, optional: true, nullable: true, api_name: "summarySnippet"
 
-      field :assigned_to_sharing_entries, -> { Internal::Types::Array[Streak_crm::Types::UserBrief] }, optional: false, nullable: false, api_name: "assignedToSharingEntries"
+      field :assigned_to, -> { Internal::Types::Array[Streak_crm::Types::UserBrief] }, optional: false, nullable: false, api_name: "assignedTo"
 
       field :creator_sharing_entry, -> { Streak_crm::Types::UserBrief }, optional: true, nullable: true, api_name: "creatorSharingEntry"
 
