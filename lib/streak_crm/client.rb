@@ -64,7 +64,7 @@ module Streak_crm
       @raw_client = Streak_crm::Internal::Http::RawClient.new(
         base_url: base_url || Streak_crm::Environment::DEFAULT,
         headers: {
-          "User-Agent" => "streak_crm/0.9.0",
+          "User-Agent" => "streak_crm/0.9.1",
           "X-Fern-Language" => "Ruby",
           Authorization: "Bearer #{token}"
         },

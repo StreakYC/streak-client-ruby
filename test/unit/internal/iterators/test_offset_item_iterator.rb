@@ -45,6 +45,64 @@ ALL_TEST_ITERATOR_CONFIGS = [true, false].map do |step|
 end.flatten
 
 class OffsetItemIteratorTest < Minitest::Test
+  def test_total_boundary_stops_after_a_full_page
+    metadata = Struct.new(:start, :total).new(2.0, 4)
+    page = Struct.new(:items, :metadata).new([1, 2], metadata)
+    offsets = []
+    iterator = Streak_crm::Internal::OffsetItemIterator.new(
+      initial_page: 2, item_field: :items, has_next_field: nil, step: true,
+      total_field: %i[metadata total], start_field: %i[metadata start], page_size: 2
+    ) do |offset|
+      offsets << offset
+      page
+    end
+
+    assert_equal [1, 2], iterator.to_a
+    assert_equal [2], offsets
+  end
+
+  def test_missing_metadata_uses_short_page_or_empty_fallback
+    response = Struct.new(:items, :total, :start)
+    [[nil, 1], [10, nil]].each do |total, start|
+      [nil, 2].each do |page_size|
+        requests = []
+        iterator = Streak_crm::Internal::OffsetItemIterator.new(
+          initial_page: 1, item_field: :items, has_next_field: nil, step: false,
+          total_field: :total, start_field: :start, page_size:
+        ) do |page|
+          requests << page
+          response.new(page == 1 ? [1] : [], total, start)
+        end
+
+        assert_equal [1], iterator.to_a
+        assert_equal(page_size.nil? ? [1, 2] : [1], requests)
+      end
+    end
+  end
+
+  def test_explicit_continuation_overrides_metadata_and_short_page
+    response = Struct.new(:items, :total, :start, :has_next)
+    pages = [
+      response.new([], 1, 0, true),
+      response.new([1], 1, 0, true),
+      response.new([2], 100, 1, false)
+    ]
+    requests = []
+    iterator = Streak_crm::Internal::OffsetItemIterator.new(
+      initial_page: 1, item_field: :items, has_next_field: :has_next, step: false,
+      total_field: :total, start_field: :start, page_size: 10
+    ) do |page|
+      requests << page
+      pages.fetch(page - 1)
+    end
+
+    assert_equal 1, iterator.next_element
+    assert_predicate iterator, :next?
+    assert_equal 2, iterator.next_element
+    refute_predicate iterator, :next?
+    assert_equal [1, 2, 3], requests
+  end
+
   def make_iterator(config)
     @times_called = 0
 

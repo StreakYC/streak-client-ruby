@@ -15,14 +15,21 @@ module Streak_crm
       # @param item_field [Symbol, Array<Symbol>] The field (or nested path) to pull the list of items to iterate over.
       # @param has_next_field [Symbol, Array<Symbol>] The field (or nested path) to pull the boolean of whether a next page exists from, if any.
       # @param step [Boolean] If true, treats the page number as a true offset (i.e. increments the page number by the number of items returned from each call rather than just 1)
+      # @param total_field [Symbol, Array<Symbol>, nil] The total item count field.
+      # @param start_field [Symbol, Array<Symbol>, nil] The starting item offset field.
+      # @param page_size [Integer, Float, nil] The effective request page size.
       # @param block [Proc] A block which is responsible for receiving a page number to use and returning the given page from the API.
       #   The block should return a two-element array: [parsed_page, raw_http_response].
       # @return [Streak_crm::Internal::OffsetPageIterator]
-      def initialize(initial_page:, item_field:, has_next_field:, step:, &block)
+      def initialize(initial_page:, item_field:, has_next_field:, step:, total_field: nil, start_field: nil,
+                     page_size: nil, &block)
         @initial_page = initial_page || (step ? 0 : 1)
         @item_field = item_field
         @has_next_field = has_next_field
         @step = step
+        @total_field = total_field
+        @start_field = start_field
+        @page_size = page_size
         @get_next_page = block
         @http_response = nil
         @first_page_requested = false
@@ -87,42 +94,23 @@ module Streak_crm
         return false if @page_number.nil?
 
         return @has_next_page unless @has_next_page.nil?
-        return true if @next_page && page_has_items?(@next_page)
-        return @has_next_page = false if @next_page
 
-        fetched_page = fetch_page(@page_number)
-        fetched_page_items = read_field(fetched_page, @item_field)
-        if fetched_page_items.nil? || fetched_page_items.empty?
-          @has_next_page = false
-        else
-          @next_page = fetched_page
-          true
-        end
+        @next_page = next_nonempty_page
+        !@next_page.nil?
       end
 
       # Returns the next page from the API.
       def next_page
         return nil if @page_number.nil?
 
-        if @next_page
-          this_page = @next_page
-          @next_page = nil
-        else
-          this_page = fetch_page(@page_number)
-        end
+        this_page = next_nonempty_page
+        return nil if this_page.nil?
 
-        @has_next_page = read_field(this_page, @has_next_field) if @has_next_field
-
-        items = read_field(this_page, @item_field)
-        if items.nil? || items.empty?
-          @page_number = nil
-          return nil
-        elsif @step
-          @page_number += items.length
-        else
-          @page_number += 1
-        end
-
+        @next_page = nil
+        count = read_field(this_page, @item_field).length
+        @has_next_page = continuation(this_page, count)
+        increment = @step ? count : 1
+        @page_number = @has_next_page == false ? nil : @page_number + increment
         this_page
       end
 
@@ -132,9 +120,32 @@ module Streak_crm
 
       private
 
-      def page_has_items?(page)
-        items = read_field(page, @item_field)
-        !items.nil? && !items.empty?
+      def next_nonempty_page
+        page = @next_page || fetch_page(@page_number)
+        while read_field(page, @item_field).to_a.empty?
+          unless @has_next_field && read_field(page, @has_next_field) == true
+            @page_number = nil
+            return nil
+          end
+
+          @page_number += 1 unless @step
+          page = fetch_page(@page_number)
+        end
+        page
+      end
+
+      def continuation(page, count)
+        return read_field(page, @has_next_field) == true if @has_next_field
+
+        if @total_field && @start_field
+          total = read_field(page, @total_field)
+          start = read_field(page, @start_field)
+          return false if !total.nil? && !start.nil? && start + count >= total
+        end
+
+        return false if !@page_size.nil? && count < @page_size
+
+        nil
       end
 
       def fetch_page(page_number)
